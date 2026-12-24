@@ -1,145 +1,2413 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="vi">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Ôn tập KTPL 12 – Đề 02</title>
-<meta name="claude:search" content="Bài ôn tập cuối học kì I môn Giáo dục Kinh tế và Pháp luật 12, đề 02. Làm 24 câu trắc nghiệm và 4 câu đúng sai, xem đáp án, nhờ AI giải thích và hỏi đáp từng câu.">
-<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700&display=swap" rel="stylesheet">
-<style>
-:root{color-scheme:light;--bg:#eef2f7;--paper:#fff;--ink:#17233c;--mute:#5c6780;--line:#cbd4e3;--pen:#2447b8;--ok:#117a4b;--red:#c02b2b;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#101624;--paper:#182033;--ink:#e6ebf5;--mute:#9aa6bf;--line:#34405a;--pen:#8fabff;--ok:#54cf96;--red:#ff8585}}
-:root[data-theme=dark]{color-scheme:dark;--bg:#101624;--paper:#182033;--ink:#e6ebf5;--mute:#9aa6bf;--line:#34405a;--pen:#8fabff;--ok:#54cf96;--red:#ff8585}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 'Be Vietnam Pro',system-ui,sans-serif}
-main{max-width:760px;margin:auto;padding:20px 14px 90px}
-h1{font-size:1.5rem;line-height:1.35;margin:0}h2{font-size:1.1rem;margin:30px 0 10px;border-bottom:2px solid var(--pen);padding-bottom:6px}
-section{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:16px;margin-bottom:12px}
-p{margin:0 0 10px}
-button,input{font:inherit;color:inherit;background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:7px 12px}
-button{cursor:pointer}:focus-visible{outline:3px solid var(--pen);outline-offset:2px}
-.opt{display:flex;gap:10px;width:100%;text-align:left;border:0;padding:6px 2px}
-.opt b{flex:none;width:28px;height:28px;border:1.5px solid var(--mute);border-radius:50%;display:grid;place-items:center;font-size:.85rem}
-.on b{background:var(--pen);border-color:var(--pen);color:var(--paper)}
-.ok{color:var(--ok)}.ok b{border-color:var(--ok);box-shadow:0 0 0 2px var(--ok)}
-.bad{color:var(--red)}.bad b{border-color:var(--red)}
-.tools,.ask{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.ask input{flex:1;min-width:180px}
-.ai{white-space:pre-wrap;border-left:3px solid var(--pen);padding-left:12px;margin-top:10px}.ai:empty{display:none}
-.tf{border-top:1px solid var(--line);padding:10px 0}
-footer{position:fixed;left:0;right:0;bottom:0;background:var(--paper);border-top:1px solid var(--line);padding:10px 14px calc(10px + env(safe-area-inset-bottom,0px));display:flex;gap:10px;justify-content:center;align-items:center;flex-wrap:wrap}
-[hidden]{display:none!important}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="artifact-type" content="tool">
+  <meta name="design-style" content="briefing">
+  <title>Ôn tập cuối học kì I — Giáo dục Kinh tế và Pháp luật 12 (Đề 02)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      color-scheme: light;
+
+      /* Briefing palette tokens */
+      --background: #faf9f5;
+      --surface-container-low: #ffffff;
+      --surface-container: #f1efe8;
+      --surface-container-high: #e6e2d6;
+
+      /* Ink */
+      --on-surface: #17181a;
+      --on-surface-variant: #56585c;
+
+      /* Rules */
+      --outline: #17181a;
+      --outline-variant: #dedad0;
+      --border-strong: #c8c4b8;
+
+      /* Accents */
+      --primary: #17181a;
+      --on-primary: #faf9f5;
+      --primary-container: #f2b705;
+      --on-primary-container: #17181a;
+      --secondary: #1f4e5f;
+      --on-secondary: #ffffff;
+      --tertiary: #785008;
+      --tertiary-container: #f5e6c4;
+      --error: #b42318;
+      --on-error: #ffffff;
+      --error-container: #fef3f2;
+      --error-border: #f3c4be;
+
+      /* Semantic tokens harmonized with Briefing */
+      --positive: #2b6e52;
+      --on-positive: #ffffff;
+      --positive-container: #ebf5f0;
+      --positive-border: #b7decb;
+      --warning: #8c5400;
+      --warning-container: #fef7e6;
+      --info-container: #edf4f7;
+      --info-border: #bcd4de;
+
+      /* Data series */
+      --data-1: #1f4e5f;
+      --data-2: #d99000;
+      --data-3: #2b6e52;
+      --data-4: #b84a39;
+      --data-context: #c4bfb2;
+
+      /* Focus */
+      --focus: #1f4e5f;
+
+      /* Fonts */
+      --font-headline: 'Source Serif 4', serif;
+      --font-body: 'Plus Jakarta Sans', sans-serif;
+      --font-label: 'JetBrains Mono', 'Plus Jakarta Sans', monospace;
+
+      /* Shape */
+      --rounded: 0.25rem;
+      --rounded-lg: 0.375rem;
+      --rounded-full: 0.25rem;
+      --badge-radius: 2px;
+
+      /* Style effects */
+      --section-rule: 1.5px solid var(--outline);
+      --card-border: 1px solid var(--outline-variant);
+      --heading-tracking: -0.02em;
+      --label-tracking: 0.04em;
+
+      /* Type scale (Focused Tool) */
+      --display-size: clamp(1.75rem, 1.4rem + 1.2vw, 2.25rem);
+      --headline-size: clamp(1.25rem, 1.1rem + 0.5vw, 1.5rem);
+      --subhead-size: clamp(1.0625rem, 1rem + 0.25vw, 1.1875rem);
+      --body-size: clamp(0.9375rem, 0.9rem + 0.15vw, 1rem);
+      --label-size: 0.75rem;
+
+      /* Spacing scale (4pt base) */
+      --space-xs: 0.25rem;
+      --space-sm: 0.5rem;
+      --space-md: 1rem;
+      --space-lg: 1.5rem;
+      --space-xl: 2.5rem;
+      --space-2xl: 4rem;
+      --space-3xl: 6rem;
+
+      /* Motion */
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+      --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+      --dur-micro: 120ms;
+      --dur-short: 220ms;
+      --dur-long: 420ms;
+    }
+
+    /* Base reset */
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body {
+      overflow-x: clip;
+      margin: 0;
+      padding: 0;
+      background-color: var(--background);
+      color: var(--on-surface);
+      font-family: var(--font-body);
+      font-size: var(--body-size);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    header { position: static !important; }
+    button, input, select, textarea {
+      font-family: inherit;
+      font-size: inherit;
+    }
+
+    .page-grid {
+      display: grid;
+      gap: var(--space-lg);
+      padding: var(--space-lg);
+      max-width: 1220px;
+      margin: 0 auto;
+      overflow: hidden;
+    }
+    .page-grid * { min-width: 0; }
+
+    /* Focus visibility */
+    :focus-visible {
+      outline: 2.5px solid var(--focus);
+      outline-offset: 2px;
+    }
+
+    /* Masthead / Dossier Bar */
+    .dossier-header {
+      padding-top: var(--space-xs);
+    }
+    .dossier-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+      border-bottom: var(--section-rule);
+      padding-bottom: var(--space-sm);
+      margin-bottom: var(--space-md);
+    }
+    .dossier-bar-left {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--space-sm);
+    }
+    .dossier-pill {
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+      font-family: var(--font-body);
+      font-weight: 700;
+      font-size: var(--label-size);
+      letter-spacing: var(--label-tracking);
+      text-transform: uppercase;
+      padding: var(--space-xs) var(--space-sm);
+      border-radius: var(--badge-radius);
+      display: inline-flex;
+      align-items: center;
+    }
+    .dossier-meta {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      color: var(--on-surface-variant);
+      text-transform: uppercase;
+      letter-spacing: var(--label-tracking);
+    }
+    .title {
+      font-family: var(--font-headline);
+      font-size: var(--display-size);
+      font-weight: 600;
+      letter-spacing: var(--heading-tracking);
+      line-height: 1.12;
+      color: var(--on-surface);
+      margin: 0;
+    }
+    .standfirst {
+      font-family: var(--font-body);
+      font-size: var(--subhead-size);
+      font-weight: 600;
+      color: var(--secondary);
+      margin: var(--space-xs) 0 0 0;
+      max-width: 72ch;
+      line-height: 1.45;
+    }
+
+    /* Top Control & Summary Strip */
+    .summary-strip {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr));
+      gap: var(--space-md);
+    }
+    .figure-card {
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-md) var(--space-lg);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: var(--space-sm);
+    }
+    .figure-label {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 600;
+      color: var(--on-surface-variant);
+      text-transform: uppercase;
+      letter-spacing: var(--label-tracking);
+    }
+    .figure-value {
+      font-family: var(--font-headline);
+      font-size: var(--headline-size);
+      font-weight: 600;
+      font-variant-numeric: lining-nums tabular-nums;
+      color: var(--on-surface);
+      line-height: 1.15;
+    }
+    .figure-sub {
+      font-size: 0.875rem;
+      color: var(--on-surface-variant);
+    }
+
+    /* Progress bar */
+    .progress-track {
+      width: 100%;
+      height: 8px;
+      background: var(--surface-container);
+      border-radius: var(--rounded);
+      overflow: hidden;
+    }
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: var(--data-1);
+      transition: width var(--dur-short) var(--ease-out);
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-xs);
+      min-height: 44px;
+      padding: var(--space-sm) var(--space-md);
+      border-radius: var(--rounded);
+      font-weight: 600;
+      font-size: 0.9375rem;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: background-color var(--dur-micro) var(--ease-out), color var(--dur-micro) var(--ease-out), box-shadow var(--dur-micro) var(--ease-out), transform var(--dur-micro) var(--ease-out);
+      text-align: center;
+    }
+    .btn:active:not(:disabled) {
+      transform: translateY(1px);
+    }
+    .btn:disabled {
+      opacity: 0.5;
+      cursor: not-allowed;
+    }
+    .btn-primary {
+      background: var(--primary);
+      color: var(--on-primary);
+    }
+    .btn-primary:hover:not(:disabled) {
+      background: var(--secondary);
+    }
+    .btn-secondary {
+      background: var(--surface-container-low);
+      color: var(--on-surface);
+      border-color: var(--border-strong);
+    }
+    .btn-secondary:hover:not(:disabled) {
+      background: var(--surface-container);
+    }
+    .btn-danger-armed {
+      background: var(--error);
+      color: var(--on-error);
+      border-color: var(--error);
+    }
+    .btn-sm {
+      min-height: 44px;
+      padding: var(--space-xs) var(--space-md);
+      font-size: 0.875rem;
+    }
+    .btn-ai {
+      background: var(--info-container);
+      color: var(--secondary);
+      border-color: var(--info-border);
+    }
+    .btn-ai:hover:not(:disabled) {
+      background: var(--surface-container-high);
+    }
+    .btn-ai.is-open {
+      background: var(--secondary);
+      color: var(--on-secondary);
+      border-color: var(--secondary);
+    }
+    .btn-answer.is-open {
+      background: var(--tertiary-container);
+      color: var(--tertiary);
+      border-color: var(--tertiary);
+    }
+
+    .action-cluster {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+      align-items: center;
+    }
+
+    /* Toolbar: Filters & Topic Selector */
+    .toolbar {
+      background: var(--surface-container);
+      border-top: var(--section-rule);
+      border-radius: 0 0 var(--rounded-lg) var(--rounded-lg);
+      padding: var(--space-md);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: end;
+      justify-content: space-between;
+      gap: var(--space-md);
+    }
+    .filter-group {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+    }
+    .filter-label {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 600;
+      color: var(--on-surface-variant);
+      text-transform: uppercase;
+      letter-spacing: var(--label-tracking);
+    }
+    .chip-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+    }
+    .filter-chip {
+      min-height: 44px;
+      padding: var(--space-xs) var(--space-md);
+      border-radius: var(--rounded);
+      border: 1px solid var(--border-strong);
+      background: var(--surface-container-low);
+      color: var(--on-surface);
+      font-weight: 600;
+      font-size: 0.875rem;
+      cursor: pointer;
+      transition: background-color var(--dur-micro) var(--ease-out), color var(--dur-micro) var(--ease-out);
+    }
+    .filter-chip:hover {
+      background: var(--surface-container-high);
+    }
+    .filter-chip.is-active {
+      background: var(--primary);
+      color: var(--on-primary);
+      border-color: var(--primary);
+    }
+    .topic-select {
+      min-height: 44px;
+      padding: var(--space-xs) var(--space-xl) var(--space-xs) var(--space-md);
+      border-radius: var(--rounded);
+      border: 1px solid var(--border-strong);
+      background: var(--surface-container-low);
+      color: var(--on-surface);
+      font-weight: 500;
+      font-size: 0.9375rem;
+      cursor: pointer;
+      max-width: 100%;
+    }
+
+    /* Post-Submission Analysis Panel */
+    .results-panel {
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-top: 3px solid var(--secondary);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+      display: none;
+      gap: var(--space-lg);
+    }
+    .results-panel.is-visible {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr);
+      animation: fadeSlide var(--dur-short) var(--ease-out);
+    }
+    .score-hero {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+      padding-right: var(--space-md);
+      border-right: var(--card-border);
+    }
+    .score-big {
+      font-family: var(--font-headline);
+      font-size: clamp(2.25rem, 1.8rem + 1.5vw, 3rem);
+      font-weight: 700;
+      line-height: 1;
+      color: var(--secondary);
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    .score-breakdown-list {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+      margin: var(--space-xs) 0 0 0;
+      padding: 0;
+      list-style: none;
+    }
+    .score-breakdown-list li {
+      display: flex;
+      justify-content: space-between;
+      gap: var(--space-sm);
+      font-size: 0.9375rem;
+      padding: var(--space-xs) 0;
+      border-bottom: 1px solid var(--outline-variant);
+    }
+    .topic-bars {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+    }
+    .topic-bar-row {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: var(--space-xs) var(--space-md);
+      align-items: center;
+    }
+    .topic-bar-name {
+      font-size: 0.875rem;
+      font-weight: 600;
+      color: var(--on-surface);
+    }
+    .topic-bar-stat {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      color: var(--on-surface-variant);
+      font-variant-numeric: tabular-nums;
+    }
+    .topic-bar-track {
+      grid-column: 1 / -1;
+      height: 8px;
+      background: var(--surface-container);
+      border-radius: var(--rounded);
+      overflow: hidden;
+    }
+    .topic-bar-fill {
+      height: 100%;
+      background: var(--positive);
+      transition: width var(--dur-long) var(--ease-out);
+    }
+
+    /* Main Workspace Layout: Questions + Quick Navigator */
+    .workspace-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 290px;
+      gap: var(--space-lg);
+      align-items: start;
+    }
+    .questions-column {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-lg);
+    }
+
+    /* Section Headers */
+    .section-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: var(--space-sm);
+      border-bottom: var(--section-rule);
+      padding-bottom: var(--space-sm);
+      margin-top: var(--space-sm);
+    }
+    .section-title {
+      font-family: var(--font-headline);
+      font-size: var(--headline-size);
+      font-weight: 600;
+      letter-spacing: var(--heading-tracking);
+      margin: 0;
+      color: var(--on-surface);
+    }
+    .section-subtitle {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      color: var(--secondary);
+      text-transform: uppercase;
+      letter-spacing: var(--label-tracking);
+    }
+
+    /* Question Cards */
+    .question-wrapper {
+      container-type: inline-size;
+    }
+    .question-card {
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+      transition: box-shadow var(--dur-micro) var(--ease-out);
+    }
+    .question-card.state-correct {
+      box-shadow: inset 4px 0 0 var(--positive);
+    }
+    .question-card.state-wrong {
+      box-shadow: inset 4px 0 0 var(--error);
+    }
+    .question-card.state-partial {
+      box-shadow: inset 4px 0 0 var(--data-2);
+    }
+
+    .q-meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+    }
+    .q-badges {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--space-sm);
+    }
+    .index-num {
+      font-family: var(--font-label);
+      font-weight: 600;
+      font-size: var(--label-size);
+      color: var(--secondary);
+      background: var(--surface-container);
+      padding: var(--space-xs) var(--space-sm);
+      border-radius: var(--badge-radius);
+      letter-spacing: var(--label-tracking);
+    }
+    .topic-tag {
+      font-size: var(--label-size);
+      font-weight: 600;
+      color: var(--tertiary);
+      background: var(--tertiary-container);
+      padding: var(--space-xs) var(--space-sm);
+      border-radius: var(--rounded);
+    }
+    .status-pill {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 600;
+      padding: var(--space-xs) var(--space-sm);
+      border-radius: var(--rounded);
+      background: var(--surface-container);
+      color: var(--on-surface-variant);
+    }
+    .status-pill.is-answered {
+      background: var(--info-container);
+      color: var(--secondary);
+    }
+    .status-pill.is-correct {
+      background: var(--positive-container);
+      color: var(--positive);
+    }
+    .status-pill.is-wrong {
+      background: var(--error-container);
+      color: var(--error);
+    }
+    .status-pill.is-partial {
+      background: var(--warning-container);
+      color: var(--warning);
+    }
+
+    .q-stem {
+      font-size: var(--subhead-size);
+      font-weight: 600;
+      color: var(--on-surface);
+      margin: 0;
+      line-height: 1.5;
+      max-width: 72ch;
+    }
+
+    /* Part 1 Options */
+    .options-list {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--space-sm);
+    }
+    .option-btn {
+      display: grid;
+      grid-template-columns: 32px minmax(0, 1fr) auto;
+      align-items: center;
+      gap: var(--space-md);
+      width: 100%;
+      min-height: 44px;
+      padding: var(--space-sm) var(--space-md);
+      background: var(--surface-container-low);
+      border: 1px solid var(--outline-variant);
+      border-radius: var(--rounded);
+      text-align: left;
+      cursor: pointer;
+      color: var(--on-surface);
+      transition: background-color var(--dur-micro) var(--ease-out), box-shadow var(--dur-micro) var(--ease-out);
+    }
+    .option-btn:hover {
+      background: var(--surface-container);
+    }
+    .option-btn.is-selected {
+      background: var(--info-container);
+      box-shadow: inset 0 0 0 2px var(--secondary);
+    }
+    .option-btn.is-correct-reveal {
+      background: var(--positive-container);
+      box-shadow: inset 0 0 0 2px var(--positive);
+    }
+    .option-btn.is-wrong-reveal {
+      background: var(--error-container);
+      box-shadow: inset 0 0 0 2px var(--error);
+    }
+    .option-key {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 32px;
+      height: 32px;
+      border-radius: var(--badge-radius);
+      background: var(--surface-container);
+      color: var(--on-surface);
+      font-family: var(--font-label);
+      font-weight: 600;
+      font-size: 0.875rem;
+    }
+    .option-btn.is-selected .option-key {
+      background: var(--secondary);
+      color: var(--on-secondary);
+    }
+    .option-btn.is-correct-reveal .option-key {
+      background: var(--positive);
+      color: var(--on-positive);
+    }
+    .option-btn.is-wrong-reveal .option-key {
+      background: var(--error);
+      color: var(--on-error);
+    }
+    .option-text {
+      line-height: 1.5;
+    }
+    .option-badge {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 600;
+    }
+    .option-badge.is-correct { color: var(--positive); }
+    .option-badge.is-wrong { color: var(--error); }
+
+    /* Part 2 Situation & Statements */
+    .case-context {
+      background: var(--surface-container);
+      border-left: 3px solid var(--secondary);
+      padding: var(--space-md);
+      border-radius: 0 var(--rounded) var(--rounded) 0;
+      font-size: var(--body-size);
+      line-height: 1.6;
+      color: var(--on-surface);
+    }
+    .case-context-label {
+      display: block;
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 600;
+      color: var(--secondary);
+      text-transform: uppercase;
+      letter-spacing: var(--label-tracking);
+      margin-bottom: var(--space-xs);
+    }
+    .statements-list {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+    }
+    .statement-row {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: var(--space-md);
+      align-items: center;
+      padding: var(--space-md);
+      border: 1px solid var(--outline-variant);
+      border-radius: var(--rounded);
+      background: var(--surface-container-low);
+    }
+    .statement-row.is-correct-reveal {
+      background: var(--positive-container);
+      box-shadow: inset 3px 0 0 var(--positive);
+    }
+    .statement-row.is-wrong-reveal {
+      background: var(--error-container);
+      box-shadow: inset 3px 0 0 var(--error);
+    }
+    .statement-text {
+      line-height: 1.55;
+      color: var(--on-surface);
+    }
+    .statement-num {
+      font-family: var(--font-label);
+      font-weight: 600;
+      color: var(--secondary);
+      margin-right: var(--space-xs);
+    }
+    .tf-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--space-sm);
+    }
+    .tf-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-xs);
+      min-width: 78px;
+      min-height: 44px;
+      padding: var(--space-xs) var(--space-sm);
+      border-radius: var(--rounded);
+      border: 1px solid var(--border-strong);
+      background: var(--surface-container-low);
+      color: var(--on-surface);
+      font-weight: 600;
+      font-size: 0.875rem;
+      cursor: pointer;
+      transition: background-color var(--dur-micro) var(--ease-out), color var(--dur-micro) var(--ease-out);
+    }
+    .tf-btn:hover {
+      background: var(--surface-container);
+    }
+    .tf-btn.is-selected {
+      background: var(--secondary);
+      color: var(--on-secondary);
+      border-color: var(--secondary);
+    }
+    .tf-btn.is-correct-target {
+      box-shadow: inset 0 0 0 2px var(--positive);
+      color: var(--positive);
+    }
+    .tf-btn.is-selected.is-correct-target {
+      background: var(--positive);
+      color: var(--on-positive);
+      border-color: var(--positive);
+    }
+    .tf-btn.is-selected.is-wrong-target {
+      background: var(--error);
+      color: var(--on-error);
+      border-color: var(--error);
+    }
+    .tf-key {
+      font-family: var(--font-label);
+      font-weight: 700;
+    }
+
+    @container (max-width: 520px) {
+      .statement-row {
+        grid-template-columns: 1fr;
+      }
+      .tf-controls {
+        justify-content: flex-start;
+      }
+    }
+
+    /* Question Footer & AI Explanation Drawer */
+    .q-footer {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+      padding-top: var(--space-sm);
+      border-top: 1px solid var(--outline-variant);
+    }
+    .q-footer-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+    }
+    .inline-answer-note {
+      font-family: var(--font-label);
+      font-size: 0.8125rem;
+      font-weight: 600;
+      color: var(--positive);
+    }
+
+    .ai-box {
+      background: var(--surface-container);
+      border-top: 2px solid var(--secondary);
+      border-radius: 0 0 var(--rounded) var(--rounded);
+      padding: var(--space-md);
+      display: none;
+      flex-direction: column;
+      gap: var(--space-sm);
+    }
+    .ai-box.is-open {
+      display: flex;
+      animation: fadeSlide var(--dur-short) var(--ease-out);
+    }
+    .ai-box-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+    }
+    .ai-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-xs);
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: var(--label-tracking);
+      color: var(--secondary);
+    }
+    .ai-answer-chip {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 600;
+      padding: var(--space-xs) var(--space-sm);
+      background: var(--positive-container);
+      color: var(--positive);
+      border-radius: var(--rounded);
+    }
+    .ai-body {
+      font-size: 0.9375rem;
+      line-height: 1.65;
+      color: var(--on-surface);
+    }
+    .ai-body p {
+      margin: 0 0 var(--space-sm) 0;
+    }
+    .ai-body p:last-child {
+      margin-bottom: 0;
+    }
+    .ai-key-tip {
+      background: var(--surface-container-low);
+      border-left: 3px solid var(--primary-container);
+      padding: var(--space-sm) var(--space-md);
+      font-size: 0.875rem;
+      color: var(--on-surface);
+    }
+    .ai-stmt-list {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+    .ai-stmt-item {
+      background: var(--surface-container-low);
+      border: 1px solid var(--outline-variant);
+      border-radius: var(--rounded);
+      padding: var(--space-sm) var(--space-md);
+      font-size: 0.9rem;
+      line-height: 1.55;
+    }
+    .ai-stmt-verdict {
+      font-family: var(--font-label);
+      font-weight: 600;
+      margin-right: var(--space-xs);
+    }
+    .ai-stmt-verdict.is-true { color: var(--positive); }
+    .ai-stmt-verdict.is-false { color: var(--error); }
+
+    /* Sidebar Navigator (Phiếu điều hướng câu hỏi) */
+    .nav-aside {
+      background: var(--surface-container);
+      border-top: var(--section-rule);
+      padding: var(--space-md);
+      border-radius: 0 0 var(--rounded-lg) var(--rounded-lg);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+    }
+    .nav-group-title {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 600;
+      color: var(--on-surface-variant);
+      text-transform: uppercase;
+      letter-spacing: var(--label-tracking);
+      margin: 0 0 var(--space-xs) 0;
+    }
+    .nav-grid {
+      display: grid;
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+      gap: var(--space-xs);
+    }
+    .nav-grid-part2 {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: var(--space-xs);
+    }
+    .nav-dot {
+      min-height: 36px;
+      padding: var(--space-xs);
+      border-radius: var(--rounded);
+      border: 1px solid var(--outline-variant);
+      background: var(--surface-container-low);
+      color: var(--on-surface);
+      font-family: var(--font-label);
+      font-size: 0.8125rem;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: background-color var(--dur-micro) var(--ease-out);
+    }
+    .nav-dot:hover {
+      background: var(--surface-container-high);
+    }
+    .nav-dot.is-answered {
+      background: var(--info-container);
+      color: var(--secondary);
+      border-color: var(--secondary);
+    }
+    .nav-dot.is-correct {
+      background: var(--positive);
+      color: var(--on-positive);
+      border-color: var(--positive);
+    }
+    .nav-dot.is-wrong {
+      background: var(--error);
+      color: var(--on-error);
+      border-color: var(--error);
+    }
+    .nav-dot.is-partial {
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+      border-color: var(--tertiary);
+    }
+    .legend-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+      font-size: 0.8125rem;
+      color: var(--on-surface-variant);
+      padding-top: var(--space-xs);
+      border-top: 1px solid var(--outline-variant);
+    }
+    .legend-item {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-xs);
+    }
+    .legend-swatch {
+      width: 12px;
+      height: 12px;
+      border-radius: var(--badge-radius);
+      border: 1px solid var(--outline-variant);
+      background: var(--surface-container-low);
+    }
+    .legend-swatch.is-answered { background: var(--info-container); border-color: var(--secondary); }
+    .legend-swatch.is-correct { background: var(--positive); border-color: var(--positive); }
+    .legend-swatch.is-wrong { background: var(--error); border-color: var(--error); }
+
+    /* Empty Filter State */
+    .empty-state {
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-xl);
+      text-align: left;
+      display: none;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: var(--space-sm);
+    }
+    .empty-state.is-visible {
+      display: flex;
+    }
+
+    /* Footer */
+    .page-footer {
+      border-top: var(--card-border);
+      padding-top: var(--space-md);
+      margin-top: var(--space-md);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: var(--space-md);
+      font-size: 0.875rem;
+      color: var(--on-surface-variant);
+    }
+
+    /* Hidden utility */
+    .is-hidden { display: none !important; }
+
+    @keyframes fadeSlide {
+      from { opacity: 0; transform: translateY(4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Responsive adjustments */
+    @media (max-width: 960px) {
+      .workspace-grid {
+        grid-template-columns: 1fr;
+      }
+      .nav-aside {
+        order: -1;
+      }
+      .results-panel.is-visible {
+        grid-template-columns: 1fr;
+      }
+      .score-hero {
+        border-right: none;
+        border-bottom: var(--card-border);
+        padding-right: 0;
+        padding-bottom: var(--space-md);
+      }
+    }
+
+    @media (max-width: 640px) {
+      .page-grid {
+        grid-template-columns: 1fr;
+        padding: var(--space-md) var(--space-sm);
+        gap: var(--space-md);
+      }
+      .question-card {
+        padding: var(--space-md);
+      }
+      .nav-grid {
+        grid-template-columns: repeat(6, minmax(0, 1fr));
+      }
+      .action-cluster {
+        width: 100%;
+      }
+      .action-cluster .btn {
+        flex: 1 1 auto;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
 </head>
 <body>
-<main>
-<h1>Ôn tập cuối học kì I<br>Giáo dục Kinh tế và Pháp luật 12 – Đề 02</h1>
-<p style="color:var(--mute);margin-top:8px">Chọn đáp án, rồi xem đáp án từng câu hoặc bấm “Nộp bài” để chấm toàn bộ.</p>
-<div id="quiz"></div>
-</main>
-<footer><span id="score" role="status"></span><button id="submit">Nộp bài</button><button id="reset">Làm lại</button></footer>
-<script>
-const P1=`Chỉ tiêu nào sau đây thuộc nhóm chỉ tiêu tiến bộ xã hội trong đánh giá phát triển kinh tế?|Tổng sản phẩm quốc nội (GDP).|Tổng thu nhập quốc dân (GNI).|Chỉ số phát triển con người (HDI).|Tốc độ tăng của GDP.|C
-Nhận định nào sau đây giải thích đúng vai trò của phát triển kinh tế?|Phát triển kinh tế nâng cao trình độ, hiệu quả sản xuất và giúp người dân thụ hưởng thành quả tăng trưởng.|Phát triển kinh tế chỉ nhằm làm tăng quy mô GDP mà không cần thay đổi cơ cấu kinh tế.|Phát triển kinh tế làm cho khoảng cách giàu nghèo giữa các nhóm dân cư tăng lên một cách tất yếu.|Phát triển kinh tế là điều kiện đủ để mọi quốc gia tự động bảo vệ được môi trường.|A
-Hành vi nào sau đây cản trở sự tăng trưởng, phát triển kinh tế?|Doanh nghiệp P đầu tư máy móc tiết kiệm năng lượng để giảm chi phí và tăng năng suất lao động.|Hợp tác xã Q liên kết với doanh nghiệp để chế biến sâu nông sản của địa phương.|Anh R khởi nghiệp sản xuất sản phẩm từ phụ phẩm nông nghiệp và tuân thủ quy định pháp luật.|Cơ sở O khai sai nguồn gốc hàng hoá nhập khẩu để trốn thuế nhằm giảm giá thành bán ra.|D
-Nội dung nào sau đây phản ánh đúng khái niệm hội nhập kinh tế quốc tế?|Quá trình quốc gia đóng cửa thị trường để bảo hộ tuyệt đối sản xuất trong nước.|Quá trình quốc gia gắn kết nền kinh tế của mình với các nền kinh tế khác dựa trên chia sẻ lợi ích.|Quá trình các quốc gia hợp nhất thành một nền kinh tế duy nhất có chung một chính phủ.|Quá trình quốc gia chỉ thực hiện xuất khẩu hàng hoá mà không nhập khẩu hàng hoá.|B
-Việt Nam là thành viên của Diễn đàn Hợp tác Kinh tế châu Á – Thái Bình Dương (APEC). Việc tham gia này thuộc cấp độ hội nhập kinh tế nào?|Hội nhập kinh tế song phương.|Hội nhập kinh tế toàn cầu.|Liên kết kinh tế giữa các tỉnh, thành phố trong nước.|Hội nhập kinh tế khu vực.|D
-Bảo hiểm có vai trò nào sau đây đối với cá nhân và gia đình?|Bảo đảm chắc chắn rằng rủi ro sẽ không xảy ra trong cuộc sống.|Thay thế hoàn toàn thu nhập từ lao động của mỗi người.|Giúp ổn định tài chính, khắc phục khó khăn khi gặp rủi ro.|Giúp tăng thu nhập chắc chắn từ việc nộp phí bảo hiểm.|C
-Loại hình bảo hiểm nào thuộc lĩnh vực chăm sóc sức khoẻ cộng đồng, do Nhà nước thực hiện, giúp người tham gia được chi trả một phần hoặc toàn bộ chi phí khám bệnh, chữa bệnh?|Bảo hiểm y tế.|Bảo hiểm thất nghiệp.|Bảo hiểm tài sản.|Bảo hiểm trách nhiệm dân sự.|A
-Nội dung nào sau đây thuộc kế hoạch hoạt động kinh doanh?|Tên kế hoạch kinh doanh.|Ý tưởng kinh doanh.|Mục tiêu kinh doanh.|Kế hoạch tiếp thị, bán hàng.|D
-Anh V dự định mở quán cà phê nhưng chưa tính toán vốn, địa điểm và khách hàng mục tiêu mà đã thuê mặt bằng. Việc chưa lập kế hoạch kinh doanh có thể dẫn đến hậu quả nào?|Chắc chắn bị cơ quan nhà nước xử phạt hành chính vì chưa có bản kế hoạch kinh doanh bằng văn bản.|Khó xác định mục tiêu, thiếu thông tin về điều kiện thực hiện nên dễ gặp rủi ro khi triển khai.|Chắc chắn có nhiều khách hàng hơn và doanh thu tăng ngay do không bị ràng buộc bởi kế hoạch.|Được miễn các chi phí đầu tư ban đầu trong suốt thời gian kinh doanh.|B
-Nội dung nào sau đây nói đúng về trách nhiệm xã hội của doanh nghiệp?|Doanh nghiệp thực hiện cả trách nhiệm bắt buộc và tự nguyện đối với xã hội, vì phát triển bền vững.|Doanh nghiệp chỉ thực hiện các trách nhiệm do pháp luật bắt buộc, không cần làm gì thêm.|Doanh nghiệp chỉ chịu trách nhiệm trước chủ sở hữu và các cổ đông của doanh nghiệp.|Doanh nghiệp chỉ phải thực hiện khi hoạt động kinh doanh đã có lợi nhuận cao.|A
-Doanh nghiệp bảo đảm kinh doanh hiệu quả, tạo việc làm, thu nhập cho người lao động và cung cấp sản phẩm chất lượng cho người tiêu dùng là thực hiện trách nhiệm nào?|Trách nhiệm pháp lí.|Trách nhiệm kinh tế.|Trách nhiệm đạo đức.|Trách nhiệm nhân văn.|B
-Hành vi nào sau đây thể hiện doanh nghiệp thiếu trách nhiệm đối với xã hội?|Công ty U công khai thông tin sản phẩm và chủ động đổi trả khi khách hàng phản ánh lỗi.|Công ty V đào tạo lại nghề cho công nhân khi chuyển đổi sang dây chuyền tự động hoá.|Công ty T phát hiện lô điện gia dụng có nguy cơ chập điện nhưng không thu hồi, vẫn tiếp tục bán ra.|Công ty W chuyển sang dùng năng lượng mặt trời cho nhà xưởng để giảm phát thải.|C
-Chỉ tiêu nào phản ánh mức độ bất bình đẳng trong phân phối thu nhập giữa các tầng lớp dân cư?|Hệ số Gini.|Tổng sản phẩm quốc nội bình quân đầu người (GDP/người).|Tổng thu nhập quốc dân (GNI).|Tỉ trọng của ngành dịch vụ trong GDP.|A
-Nhận định nào giải thích đúng vai trò của phát triển kinh tế đối với tiến bộ xã hội?|Phát triển kinh tế làm cho người dân phải giảm chi tiêu cho giáo dục, y tế để tập trung sản xuất.|Phát triển kinh tế chỉ có tác dụng tạo ra của cải vật chất, không liên quan đến công bằng xã hội.|Phát triển kinh tế giúp phân phối công bằng hơn, nâng cao chất lượng sống, giảm chênh lệch giữa các vùng.|Phát triển kinh tế bảo đảm người dân có mức thu nhập hoàn toàn như nhau ở mọi vùng.|C
-Bốn bạn trẻ trong một câu lạc bộ khởi nghiệp (tình huống giả định) nêu dự định sau. Dự định nào góp phần thúc đẩy tăng trưởng, phát triển kinh tế?|Bạn M bán hàng trực tuyến không rõ nguồn gốc, không xuất hoá đơn để thu lợi nhanh trong thời gian ngắn.|Bạn N lập nền tảng thương mại điện tử kết nối nông sản địa phương với người tiêu dùng, tuân thủ pháp luật.|Bạn P kêu gọi rút vốn khỏi mọi hoạt động sản xuất để giữ tiền mặt vì cho rằng đầu tư là rủi ro.|Bạn Q khai thác cát trái phép ven sông để bán nhằm tăng thu nhập nhanh.|B
-Hội nhập kinh tế quốc tế là quá trình quốc gia thực hiện điều nào sau đây?|Tách riêng nền kinh tế của mình khỏi các nền kinh tế khác để tự cung tự cấp.|Chấp nhận để các quốc gia khác quyết định toàn bộ chính sách kinh tế của mình.|Chỉ thu hút vốn đầu tư nước ngoài mà không tham gia vào bất kì hoạt động thương mại quốc tế nào.|Gắn kết nền kinh tế của mình với các nền kinh tế khác dựa trên chia sẻ lợi ích và chuẩn mực chung.|D
-Việt Nam kí hiệp định thương mại tự do với một quốc gia đối tác để hai bên cùng giảm thuế quan cho hàng hoá của nhau. Đây là cấp độ hội nhập kinh tế nào?|Hội nhập kinh tế khu vực.|Hội nhập kinh tế song phương.|Hội nhập kinh tế toàn cầu.|Liên kết kinh tế liên vùng trong nước.|B
-Bảo hiểm xã hội bảo đảm thay thế hoặc bù đắp một phần thu nhập của người tham gia khi họ bị giảm hoặc mất thu nhập vì lí do nào?|Ốm đau, thai sản, tai nạn lao động, bệnh nghề nghiệp, hết tuổi lao động hoặc chết.|Doanh nghiệp thay đổi chiến lược kinh doanh và cơ cấu tổ chức theo hướng mới.|Người lao động được tăng lương, thưởng theo kết quả công việc trong năm.|Người lao động chuyển nơi cư trú và làm việc sang địa phương khác.|A
-Hợp đồng bảo hiểm có đối tượng là sức khoẻ, thân thể và tính mạng con người (ốm đau, bệnh tật, tai nạn…) thuộc loại hình nào?|Bảo hiểm tài sản.|Bảo hiểm thất nghiệp.|Bảo hiểm trách nhiệm dân sự.|Bảo hiểm con người.|D
-Nội dung nào sau đây thuộc kế hoạch hoạt động kinh doanh?|Ý tưởng kinh doanh.|Mục tiêu kinh doanh.|Kế hoạch tài chính.|Điều kiện thực hiện ý tưởng kinh doanh.|C
-Phát biểu nào giải thích đúng sự cần thiết phải lập kế hoạch kinh doanh?|Giúp chủ thể kinh doanh bảo đảm chắc chắn thu được lợi nhuận ngay trong năm đầu tiên.|Giúp chủ thể kinh doanh không cần theo dõi, đánh giá kết quả kinh doanh về sau.|Giúp chủ thể kinh doanh loại bỏ hoàn toàn sự cạnh tranh trên thị trường.|Giúp chủ thể nhận diện thiếu sót, rủi ro để chủ động điều chỉnh và có định hướng tốt hơn.|D
-Khẳng định nào phản ánh đúng về trách nhiệm xã hội của doanh nghiệp?|Chỉ gồm các khoản đóng góp từ thiện của doanh nghiệp cho cộng đồng.|Gồm trách nhiệm bắt buộc và tự nguyện, mang lại ảnh hưởng tích cực cho xã hội, cộng đồng.|Chỉ áp dụng với doanh nghiệp nhà nước và các doanh nghiệp có quy mô lớn.|Là việc doanh nghiệp quảng bá thương hiệu của mình bằng mọi cách.|B
-Doanh nghiệp tuân thủ pháp luật kinh doanh, nộp thuế đầy đủ là thực hiện hình thức trách nhiệm xã hội nào?|Trách nhiệm kinh tế.|Trách nhiệm đạo đức.|Trách nhiệm pháp lí.|Trách nhiệm nhân văn.|C
-Cơ sở Y (tình huống giả định) thu mua nông sản của nông dân. Việc làm nào là biểu hiện thiếu trách nhiệm đối với xã hội?|Cơ sở Y kí hợp đồng bao tiêu nông sản nhưng khi giá giảm thì đơn phương huỷ, không trả tiền hàng đã nhận.|Cơ sở Z thanh toán đúng hạn theo hợp đồng và hỗ trợ nông dân kĩ thuật canh tác an toàn, hiệu quả.|Cơ sở X công khai giá thu mua và ghi rõ nguồn gốc nông sản trên bao bì của từng lô sản phẩm.|Cơ sở W đầu tư kho lạnh để giảm thất thoát nông sản sau thu hoạch và giữ giá ổn định cho nông dân.|A`;
-const P2=[
-["Huyện H (tình huống giả định) đẩy mạnh điện gió, điện mặt trời; trong 5 năm GDP tăng nhanh, thu nhập bình quân của người dân tăng, tỉ lệ hộ nghèo đa chiều giảm. Tuy nhiên, một số điểm khai thác cát ven sông làm sạt lở bờ sông, ảnh hưởng đến đất canh tác của người dân.","ĐSSS",["Phát triển bền vững là sự kết hợp hài hoà giữa phát triển kinh tế, phát triển xã hội và bảo vệ môi trường.","Tăng trưởng kinh tế của huyện H không có vai trò gì trong việc giảm tỉ lệ hộ nghèo đa chiều.","Việc sạt lở bờ sông chỉ ảnh hưởng đến môi trường, không tác động đến đời sống người dân và tăng trưởng của huyện H.","Để giữ nguồn thu, huyện H nên tiếp tục cho phép khai thác cát ven sông vượt mức quy định."]],
-["Việt Nam gia nhập Tổ chức Thương mại Thế giới (WTO) năm 2007 và tham gia nhiều hiệp định thương mại khu vực. Hợp tác xã N (tình huống giả định) tuân thủ tiêu chuẩn VietGAP và quy định truy xuất nguồn gốc nên xuất khẩu được nông sản sang thị trường mới. Trong khi đó, một số người lợi dụng chính sách ưu đãi để khai báo sai xuất xứ hàng hoá.","ĐĐSĐ",["Việc Việt Nam tham gia WTO là hình thức hội nhập kinh tế toàn cầu.","Hội nhập kinh tế quốc tế tạo điều kiện tiếp cận vốn, khoa học – công nghệ và kinh nghiệm quản lí từ bên ngoài.","Hội nhập kinh tế quốc tế làm cho nền kinh tế mất hoàn toàn tính độc lập, tự chủ nên các nước đang phát triển cần tránh hội nhập.","Việc khai báo sai xuất xứ hàng hoá để hưởng ưu đãi là hành vi không chấp hành chính sách hội nhập, cần bị phê phán."]],
-["Anh Q (tình huống giả định) là lao động tự do, không thuộc diện tham gia bảo hiểm xã hội bắt buộc. Một lần bị tai nạn giao thông, anh phải nghỉ việc dài ngày và thu nhập bị gián đoạn. Địa phương anh sống có chính sách trợ cấp thường xuyên cho người khuyết tật nặng và hỗ trợ vay vốn ưu đãi cho hộ cận nghèo.","ĐSĐS",["Trợ cấp thường xuyên cho người khuyết tật nặng thuộc nhóm chính sách trợ giúp xã hội.","Chỉ người nghèo mới cần được bảo đảm an sinh xã hội vì người có thu nhập ổn định không gặp rủi ro.","Anh Q có thể tham gia bảo hiểm xã hội tự nguyện để có lương hưu khi hết tuổi lao động và chọn mức đóng phù hợp với thu nhập.","Người lao động và chủ doanh nghiệp có thể thoả thuận không đóng bảo hiểm xã hội bắt buộc để tăng lương thực nhận."]],
-["Công ty G (tình huống giả định) kinh doanh vật liệu xây dựng, đầu tư hệ thống lọc bụi, kí hợp đồng lao động đầy đủ và mỗi năm trích kinh phí xây nhà tình nghĩa cho hộ nghèo. Công ty H cùng ngành, để giảm chi phí đã dùng phụ gia không rõ nguồn gốc trong sản phẩm và không trang bị bảo hộ lao động cho công nhân.","ĐSĐS",["Việc công ty G xây nhà tình nghĩa cho hộ nghèo thuộc trách nhiệm nhân văn của doanh nghiệp.","Thực hiện trách nhiệm xã hội chủ yếu làm giảm khả năng cạnh tranh của công ty G so với công ty H.","Công ty H dùng phụ gia không rõ nguồn gốc là biểu hiện thiếu trách nhiệm với người tiêu dùng và cần bị phê phán.","Vì công ty H có lợi nhuận cao nên có thể coi là đã thực hiện tốt trách nhiệm xã hội dù không bảo đảm an toàn lao động."]]];
+  <div class="page-grid">
+    <!-- Dossier Header -->
+    <header class="dossier-header">
+      <div class="dossier-bar">
+        <div class="dossier-bar-left">
+          <span class="dossier-pill">Ôn tập cuối học kì I</span>
+          <span class="dossier-meta">Giáo dục Kinh tế &amp; Pháp luật 12 • Đề 02</span>
+        </div>
+        <span class="dossier-meta" id="save-status">Tự động lưu tiến độ</span>
+      </div>
+      <h1 class="title">Luyện tập Giáo dục Kinh tế và Pháp luật 12 — Đề 02</h1>
+      <p class="standfirst">Hoàn thành 24 câu trắc nghiệm một lựa chọn và 4 tình huống Đúng/Sai (16 ý). Có thể kiểm tra đáp án từng câu, xem giải thích chi tiết từ A.I hoặc bấm Nộp bài để chấm toàn bộ theo thang điểm 10.</p>
+    </header>
 
-const quiz=document.getElementById('quiz'),score=document.getElementById('score');
-let sample=null,cards=[];
-const el=(t,text,cls)=>{const e=document.createElement(t);if(text)e.textContent=text;if(cls)e.className=cls;return e};
-const btn=(text,fn,cls)=>{const b=el('button',text,cls);b.type='button';b.onclick=fn;return b};
+    <!-- Live Summary & Action Strip -->
+    <section class="summary-strip" aria-label="Tổng quan tiến độ làm bài">
+      <div class="figure-card">
+        <span class="figure-label">Tiến độ hoàn thành</span>
+        <div class="figure-value" id="progress-headline">Phần I: 0/24 câu • Phần II: 0/16 ý</div>
+        <div class="progress-track" aria-hidden="true">
+          <div class="progress-fill" id="progress-bar-fill"></div>
+        </div>
+        <span class="figure-sub" id="progress-sub">Đã trả lời 0/40 mục đánh giá (0%)</span>
+      </div>
 
-function addAI(card,context){
-  const tools=card.tools,out=el('div','','ai'),ask=el('div','','ask'),input=el('input');
-  out.setAttribute('aria-live','polite');ask.hidden=true;
-  input.placeholder='Em chưa hiểu chỗ nào?';input.setAttribute('aria-label','Câu hỏi cho AI');
-  let history=[],busy=false;
-  async function run(q){
-    if(busy)return;
-    if(!sample){out.textContent='AI chưa dùng được ở chế độ xem này. Hãy mở trang đã xuất bản trên claude.ai và đăng nhập.';return}
-    busy=true;out.textContent='AI đang trả lời…';
-    const first=`Bạn là gia sư môn Giáo dục Kinh tế và Pháp luật 12. Trả lời bằng tiếng Việt, ngắn gọn, dễ hiểu, không dùng Markdown. Đáp án bên dưới lấy theo đề đã đánh dấu; nếu thấy sai thì nói rõ.\n\n${context}`;
-    const msgs=[{role:'user',content:first},{role:'assistant',content:'Đã rõ.'},...history.slice(-6),{role:'user',content:q}];
-    try{
-      const r=await sample(msgs,{cache:false,onText:({text})=>out.textContent=text});
-      out.textContent=r.text;history.push({role:'user',content:q},{role:'assistant',content:r.text});input.value='';
-    }catch(e){out.textContent=e.code==='rate_limited'?'Đang quá nhiều lượt hỏi, em thử lại sau ít phút.':'Chưa lấy được câu trả lời. Em bấm lại để thử.'}
-    busy=false;
-  }
-  const send=()=>input.value.trim()&&run(input.value.trim());
-  input.onkeydown=e=>{if(e.key==='Enter'&&!e.isComposing)send()};
-  ask.append(input,btn('Gửi',send));
-  tools.append(
-    btn('Giải thích từ A.I',()=>{card.reveal();run('Giải thích vì sao đáp án đúng và vì sao các phương án/ý còn lại đúng hoặc sai.')}),
-    btn('Hỏi trợ giúp A.I',()=>{ask.hidden=!ask.hidden;if(!ask.hidden)input.focus()}));
-  card.box.append(tools,ask,out);
-}
-function makeCard(){const card={box:el('section'),tools:el('div','','tools')};cards.push(card);return card}
-function viewBtn(card){card.tools.append(btn('Xem đáp án',()=>card.reveal()))}
+      <div class="figure-card">
+        <span class="figure-label">Kết quả chấm điểm</span>
+        <div class="figure-value" id="score-headline">Chưa nộp bài</div>
+        <span class="figure-sub" id="score-sub">Chọn đáp án từng câu hoặc bấm Nộp bài để chấm điểm toàn bộ đề thi.</span>
+      </div>
 
-function build(){
-  quiz.textContent='';cards=[];score.textContent='';
-  quiz.append(el('h2','Phần I. Chọn một phương án'));
-  P1.split('\n').forEach((line,i)=>{
-    const p=line.split('|'),q=p[0],opts=p.slice(1,5),key='ABCD'.indexOf(p[5]),card=makeCard();
-    let pick=-1,done=false;
-    card.box.append(el('p',`Câu ${i+1}. ${q}`));
-    const bs=opts.map((o,j)=>{const b=btn('',()=>{if(done)return;pick=j;bs.forEach((x,k)=>{x.classList.toggle('on',k===j);x.setAttribute('aria-pressed',k===j)})},'opt');b.append(el('b','ABCD'[j]),el('span',o));card.box.append(b);return b});
-    card.reveal=()=>{done=true;bs.forEach((b,j)=>{b.classList.remove('on');if(j===key)b.classList.add('ok');else if(j===pick)b.classList.add('bad')})};
-    card.result=()=>[pick===key?1:0,0];
-    viewBtn(card);
-    addAI(card,`Câu hỏi: ${q}\n${opts.map((o,j)=>'ABCD'[j]+'. '+o).join('\n')}\nĐáp án: ${p[5]}`);
-    quiz.append(card.box);
-  });
-  quiz.append(el('h2','Phần II. Chọn Đúng hoặc Sai cho mỗi ý'));
-  P2.forEach(([intro,keys,items],i)=>{
-    const card=makeCard(),picks=[],rows=[];let done=false;
-    card.box.append(el('p',`Câu ${i+1}. ${intro}`));
-    items.forEach((t,j)=>{
-      const row=el('div','','tf'),bar=el('div','','tools'),note=el('strong');
-      row.append(el('div','abcd'[j]+') '+t),bar);
-      const bs=['Đ','S'].map(v=>btn('',()=>{if(done)return;picks[j]=v;bs.forEach(x=>{x.classList.toggle('on',x.dataset.v===v);x.setAttribute('aria-pressed',x.dataset.v===v)})},'opt'));
-      bs.forEach((b,k)=>{b.dataset.v='ĐS'[k];b.style.width='auto';b.append(el('b','ĐS'[k]),el('span',k?'Sai':'Đúng'));bar.append(b)});
-      bar.append(note);card.box.append(row);rows.push({bs,note});
-    });
-    card.reveal=()=>{done=true;rows.forEach(({bs,note},j)=>{bs.forEach(b=>{b.classList.remove('on');if(b.dataset.v===keys[j])b.classList.add('ok');else if(b.dataset.v===picks[j])b.classList.add('bad')});const right=picks[j]===keys[j];note.textContent=!picks[j]?'Chưa chọn':right?'Em làm đúng':'Em làm sai';note.className=right?'ok':'bad'})};
-    card.result=()=>[0,[...keys].filter((k,j)=>picks[j]===k).length];
-    viewBtn(card);
-    addAI(card,`Tình huống: ${intro}\n${items.map((t,j)=>'abcd'[j]+') '+t+' → '+(keys[j]==='Đ'?'Đúng':'Sai')).join('\n')}`);
-    quiz.append(card.box);
-  });
-}
-document.getElementById('submit').onclick=()=>{
-  let a=0,b=0;cards.forEach(c=>{const[x,y]=c.result();a+=x;b+=y;c.reveal()});
-  score.textContent=`Phần I: ${a}/24 câu. Phần II: ${b}/16 ý.`;
-};
-document.getElementById('reset').onclick=()=>{build();scrollTo(0,0)};
-build();
-(async()=>{try{sample=await window.claude?.use('sample')}catch(e){}})();
-</script>
+      <div class="figure-card">
+        <span class="figure-label">Thao tác bài làm</span>
+        <div class="action-cluster">
+          <button type="button" class="btn btn-primary" id="btn-submit" onclick="submitExam()">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            Nộp bài
+          </button>
+          <button type="button" class="btn btn-secondary" id="btn-reset" onclick="handleReset(this)">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="1 4 1 10 7 10"/><path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"/></svg>
+            Làm lại
+          </button>
+          <button type="button" class="btn btn-ai btn-sm" id="btn-toggle-all-ai" onclick="toggleAllAI()">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3l1.912 5.813a2 2 0 0 0 1.275 1.275L21 12l-5.813 1.912a2 2 0 0 0-1.275 1.275L12 21l-1.912-5.813a2 2 0 0 0-1.275-1.275L3 12l5.813-1.912a2 2 0 0 0 1.275-1.275L12 3z"/></svg>
+            Mở hết giải thích A.I
+          </button>
+        </div>
+        <span class="figure-sub" id="action-hint">Thang điểm 10: Phần I (6,0 đ) + Phần II (4,0 đ)</span>
+      </div>
+    </section>
+
+    <!-- Post-Submission Results Breakdown -->
+    <section class="results-panel" id="results-panel" aria-live="polite">
+      <div class="score-hero">
+        <span class="figure-label">Bảng điểm chi tiết sau khi nộp bài</span>
+        <div class="score-big" id="final-score-big">0,00 / 10</div>
+        <p class="figure-sub" id="final-verdict-msg"></p>
+        <ul class="score-breakdown-list" id="score-breakdown-list"></ul>
+        <div class="action-cluster">
+          <button type="button" class="btn btn-secondary btn-sm" id="btn-filter-wrong-quick" onclick="setFilter('wrong')">Chỉ xem câu làm sai</button>
+          <button type="button" class="btn btn-secondary btn-sm" onclick="setFilter('all')">Xem lại toàn bộ đề</button>
+        </div>
+      </div>
+      <div>
+        <span class="figure-label">Mức độ nắm vững theo 5 chuyên đề KTPL 12</span>
+        <div class="topic-bars" id="topic-bars"></div>
+      </div>
+    </section>
+
+    <!-- Filter & Topic Toolbar -->
+    <section class="toolbar" aria-label="Bộ lọc câu hỏi và chuyên đề">
+      <div class="filter-group">
+        <span class="filter-label">Lọc hiển thị câu hỏi</span>
+        <div class="chip-row" id="filter-chips">
+          <button type="button" class="filter-chip is-active" data-filter="all" onclick="setFilter('all')">Tất cả (28)</button>
+          <button type="button" class="filter-chip" data-filter="part1" onclick="setFilter('part1')">Phần I (24)</button>
+          <button type="button" class="filter-chip" data-filter="part2" onclick="setFilter('part2')">Phần II (4)</button>
+          <button type="button" class="filter-chip" data-filter="unanswered" onclick="setFilter('unanswered')">Chưa làm</button>
+          <button type="button" class="filter-chip is-hidden" id="chip-wrong" data-filter="wrong" onclick="setFilter('wrong')">Làm sai</button>
+        </div>
+      </div>
+
+      <div class="filter-group">
+        <label class="filter-label" for="topic-select">Chuyên đề ôn tập</label>
+        <select class="topic-select" id="topic-select" onchange="setTopic(this.value)">
+          <option value="all">Tất cả chuyên đề (5 chủ đề)</option>
+          <option value="Tăng trưởng & Phát triển kinh tế">Tăng trưởng &amp; Phát triển kinh tế</option>
+          <option value="Hội nhập kinh tế quốc tế">Hội nhập kinh tế quốc tế</option>
+          <option value="Bảo hiểm & An sinh xã hội">Bảo hiểm &amp; An sinh xã hội</option>
+          <option value="Lập kế hoạch kinh doanh">Lập kế hoạch kinh doanh</option>
+          <option value="Trách nhiệm xã hội của doanh nghiệp">Trách nhiệm xã hội của doanh nghiệp</option>
+        </select>
+      </div>
+    </section>
+
+    <!-- Workspace: Questions + Quick Navigator -->
+    <main class="workspace-grid">
+      <div class="questions-column" id="questions-column">
+        <div class="empty-state" id="empty-state">
+          <span class="dossier-pill">Không có câu phù hợp</span>
+          <p class="q-stem" id="empty-state-msg">Không tìm thấy câu hỏi nào khớp với bộ lọc hiện tại.</p>
+          <button type="button" class="btn btn-primary btn-sm" onclick="resetFilters()">Hiển thị lại tất cả câu hỏi</button>
+        </div>
+
+        <section id="section-part1" aria-labelledby="heading-part1">
+          <div class="section-header">
+            <h2 class="section-title" id="heading-part1">Phần I. Chọn một phương án</h2>
+            <span class="section-subtitle">24 câu • 0,25 điểm / câu đúng</span>
+          </div>
+          <div class="questions-column" id="part1-container"></div>
+        </section>
+
+        <section id="section-part2" aria-labelledby="heading-part2">
+          <div class="section-header">
+            <h2 class="section-title" id="heading-part2">Phần II. Chọn Đúng hoặc Sai cho mỗi ý</h2>
+            <span class="section-subtitle">4 câu tình huống (16 ý) • tối đa 1,0 điểm / câu</span>
+          </div>
+          <div class="questions-column" id="part2-container"></div>
+        </section>
+      </div>
+
+      <!-- Quick Navigator -->
+      <aside class="nav-aside" aria-label="Bảng điều hướng câu hỏi">
+        <div>
+          <h3 class="nav-group-title">Phần I — Trắc nghiệm (01–24)</h3>
+          <div class="nav-grid" id="nav-grid-part1"></div>
+        </div>
+        <div>
+          <h3 class="nav-group-title">Phần II — Đúng / Sai (01–04)</h3>
+          <div class="nav-grid-part2" id="nav-grid-part2"></div>
+        </div>
+        <div class="legend-list">
+          <span class="legend-item"><span class="legend-swatch"></span>Chưa chọn</span>
+          <span class="legend-item"><span class="legend-swatch is-answered"></span>Đã chọn</span>
+          <span class="legend-item"><span class="legend-swatch is-correct"></span>Đúng</span>
+          <span class="legend-item"><span class="legend-swatch is-wrong"></span>Sai</span>
+        </div>
+      </aside>
+    </main>
+
+    <footer class="page-footer">
+      <span>Nguồn nội dung: Ôn tập cuối học kì I — Giáo dục Kinh tế và Pháp luật 12 (Đề 02)</span>
+      <span>Hệ thống đáp án và giải thích A.I bám sát chương trình GDPT 2018</span>
+    </footer>
+  </div>
+
+  <api-shim></api-shim>
+  <script>
+    const PART1_QUESTIONS = [
+      {
+        id: 1,
+        topic: `Tăng trưởng & Phát triển kinh tế`,
+        stem: `Chỉ tiêu nào sau đây thuộc nhóm chỉ tiêu tiến bộ xã hội trong đánh giá phát triển kinh tế?`,
+        options: {
+          A: `Tổng sản phẩm quốc nội (GDP).`,
+          B: `Tổng thu nhập quốc dân (GNI).`,
+          C: `Chỉ số phát triển con người (HDI).`,
+          D: `Tốc độ tăng của GDP.`
+        },
+        answer: `C`,
+        aiExplanation: `Phát triển kinh tế được đánh giá qua hai nhóm chỉ tiêu: nhóm chỉ tiêu tăng trưởng kinh tế (GDP, GNI, tốc độ tăng GDP/GNI) và nhóm chỉ tiêu tiến bộ xã hội (Chỉ số phát triển con người HDI, hệ số bất bình đẳng thu nhập Gini, tỉ lệ hộ nghèo đa chiều…). Do đó, HDI thuộc nhóm chỉ tiêu tiến bộ xã hội.`,
+        aiWrongNotes: `A, B, D đều là các chỉ tiêu đo lường quy mô hoặc tốc độ tăng trưởng sản lượng, thu nhập của nền kinh tế, chưa phản ánh trực tiếp chất lượng sống, y tế hay giáo dục.`,
+        aiTip: `Từ khóa: "Tiến bộ xã hội" = HDI, Gini, tỉ lệ hộ nghèo đa chiều.`
+      },
+      {
+        id: 2,
+        topic: `Tăng trưởng & Phát triển kinh tế`,
+        stem: `Nhận định nào sau đây giải thích đúng vai trò của phát triển kinh tế?`,
+        options: {
+          A: `Phát triển kinh tế nâng cao trình độ, hiệu quả sản xuất và giúp người dân thụ hưởng thành quả tăng trưởng.`,
+          B: `Phát triển kinh tế chỉ nhằm làm tăng quy mô GDP mà không cần thay đổi cơ cấu kinh tế.`,
+          C: `Phát triển kinh tế làm cho khoảng cách giàu nghèo giữa các nhóm dân cư tăng lên một cách tất yếu.`,
+          D: `Phát triển kinh tế là điều kiện đủ để mọi quốc gia tự động bảo vệ được môi trường.`
+        },
+        answer: `A`,
+        aiExplanation: `Phát triển kinh tế là quá trình tăng trưởng kinh tế gắn liền với chuyển dịch cơ cấu kinh tế hợp lí và thực hiện tiến bộ, công bằng xã hội. Quá trình này giúp nâng cao năng suất, trình độ sản xuất và đưa thành quả tăng trưởng đến với đông đảo người dân.`,
+        aiWrongNotes: `B sai vì phát triển kinh tế đòi hỏi chuyển dịch cơ cấu ngành theo hướng hiện đại; C sai vì phát triển kinh tế hướng tới giảm khoảng cách giàu nghèo; D sai vì bảo vệ môi trường cần chính sách quản lí chứ không "tự động" xảy ra.`,
+        aiTip: `Phát triển kinh tế = Tăng trưởng + Chuyển dịch cơ cấu + Tiến bộ xã hội.`
+      },
+      {
+        id: 3,
+        topic: `Tăng trưởng & Phát triển kinh tế`,
+        stem: `Hành vi nào sau đây cản trở sự tăng trưởng, phát triển kinh tế?`,
+        options: {
+          A: `Doanh nghiệp P đầu tư máy móc tiết kiệm năng lượng để giảm chi phí và tăng năng suất lao động.`,
+          B: `Hợp tác xã Q liên kết với doanh nghiệp để chế biến sâu nông sản của địa phương.`,
+          C: `Anh R khởi nghiệp sản xuất sản phẩm từ phụ phẩm nông nghiệp và tuân thủ quy định pháp luật.`,
+          D: `Cơ sở O khai sai nguồn gốc hàng hoá nhập khẩu để trốn thuế nhằm giảm giá thành bán ra.`
+        },
+        answer: `D`,
+        aiExplanation: `Hành vi khai sai nguồn gốc hàng hoá để trốn thuế là vi phạm pháp luật, gây thất thu ngân sách nhà nước, tạo cạnh tranh bất bình đẳng với các doanh nghiệp làm ăn chân chính và làm suy yếu nền kinh tế.`,
+        aiWrongNotes: `A (đổi mới công nghệ xanh), B (liên kết chế biến sâu nâng cao giá trị), C (kinh tế tuần hoàn hợp pháp) đều là những động lực tích cực thúc đẩy tăng trưởng và phát triển kinh tế.`,
+        aiTip: `Nhận diện hành vi cản trở: gian lận thương mại, trốn thuế, vi phạm pháp luật.`
+      },
+      {
+        id: 4,
+        topic: `Hội nhập kinh tế quốc tế`,
+        stem: `Nội dung nào sau đây phản ánh đúng khái niệm hội nhập kinh tế quốc tế?`,
+        options: {
+          A: `Quá trình quốc gia đóng cửa thị trường để bảo hộ tuyệt đối sản xuất trong nước.`,
+          B: `Quá trình quốc gia gắn kết nền kinh tế của mình với các nền kinh tế khác dựa trên chia sẻ lợi ích.`,
+          C: `Quá trình các quốc gia hợp nhất thành một nền kinh tế duy nhất có chung một chính phủ.`,
+          D: `Quá trình quốc gia chỉ thực hiện xuất khẩu hàng hoá mà không nhập khẩu hàng hoá.`
+        },
+        answer: `B`,
+        aiExplanation: `Hội nhập kinh tế quốc tế là quá trình một quốc gia thực hiện gắn kết nền kinh tế của mình với nền kinh tế của các quốc gia khác trong khu vực và trên thế giới dựa trên sự chia sẻ lợi ích, đồng thời tuân thủ các chuẩn mực quốc tế chung.`,
+        aiWrongNotes: `A là chính sách đóng cửa tự cung tự cấp; C nhầm lẫn với sự hợp nhất thể chế chính trị thành một nhà nước duy nhất; D sai vì thương mại quốc tế bao gồm cả xuất khẩu và nhập khẩu hai chiều.`,
+        aiTip: `Khái niệm chuẩn: Gắn kết kinh tế + Chia sẻ lợi ích + Tuân thủ chuẩn mực chung.`
+      },
+      {
+        id: 5,
+        topic: `Hội nhập kinh tế quốc tế`,
+        stem: `Việt Nam là thành viên của Diễn đàn Hợp tác Kinh tế châu Á – Thái Bình Dương (APEC). Việc tham gia này thuộc cấp độ hội nhập kinh tế nào?`,
+        options: {
+          A: `Hội nhập kinh tế song phương.`,
+          B: `Hội nhập kinh tế toàn cầu.`,
+          C: `Liên kết kinh tế giữa các tỉnh, thành phố trong nước.`,
+          D: `Hội nhập kinh tế khu vực.`
+        },
+        answer: `D`,
+        aiExplanation: `Hội nhập kinh tế quốc tế gồm 3 cấp độ: song phương (2 quốc gia), khu vực (các nước trong cùng khu vực địa lí – kinh tế như ASEAN, APEC) và toàn cầu (như WTO). APEC là diễn đàn kinh tế của khu vực châu Á – Thái Bình Dương nên thuộc hội nhập kinh tế khu vực.`,
+        aiWrongNotes: `A chỉ áp dụng giữa hai quốc gia; B áp dụng cho các tổ chức quy mô toàn cầu như WTO; C là liên kết kinh tế nội địa, không phải hội nhập quốc tế.`,
+        aiTip: `Song phương = 2 nước; Khu vực = ASEAN, APEC; Toàn cầu = WTO.`
+      },
+      {
+        id: 6,
+        topic: `Bảo hiểm & An sinh xã hội`,
+        stem: `Bảo hiểm có vai trò nào sau đây đối với cá nhân và gia đình?`,
+        options: {
+          A: `Bảo đảm chắc chắn rằng rủi ro sẽ không xảy ra trong cuộc sống.`,
+          B: `Thay thế hoàn toàn thu nhập từ lao động của mỗi người.`,
+          C: `Giúp ổn định tài chính, khắc phục khó khăn khi gặp rủi ro.`,
+          D: `Giúp tăng thu nhập chắc chắn từ việc nộp phí bảo hiểm.`
+        },
+        answer: `C`,
+        aiExplanation: `Bảo hiểm hoạt động theo cơ chế chia sẻ rủi ro ("số đông bù số ít"), giúp người tham gia và gia đình có nguồn tài chính bù đắp tổn thất, ổn định cuộc sống và vượt qua khó khăn khi chẳng may gặp rủi ro (ốm đau, tai nạn, hoả hoạn…).`,
+        aiWrongNotes: `A sai vì bảo hiểm không ngăn được rủi ro xảy ra mà chỉ khắc phục hậu quả tài chính; B sai vì bảo hiểm chỉ bù đắp một phần thu nhập; D sai vì mục đích cốt lõi của bảo hiểm là bảo vệ tài chính trước rủi ro, không phải công cụ tăng thu nhập chắc chắn.`,
+        aiTip: `Vai trò của bảo hiểm: Chuyển giao rủi ro → Ổn định tài chính khi gặp biến cố.`
+      },
+      {
+        id: 7,
+        topic: `Bảo hiểm & An sinh xã hội`,
+        stem: `Loại hình bảo hiểm nào thuộc lĩnh vực chăm sóc sức khoẻ cộng đồng, do Nhà nước thực hiện, giúp người tham gia được chi trả một phần hoặc toàn bộ chi phí khám bệnh, chữa bệnh?`,
+        options: {
+          A: `Bảo hiểm y tế.`,
+          B: `Bảo hiểm thất nghiệp.`,
+          C: `Bảo hiểm tài sản.`,
+          D: `Bảo hiểm trách nhiệm dân sự.`
+        },
+        answer: `A`,
+        aiExplanation: `Bảo hiểm y tế (BHYT) là loại hình bảo hiểm thuộc lĩnh vực chăm sóc sức khoẻ cộng đồng do Nhà nước tổ chức thực hiện không vì mục đích lợi nhuận, nhằm chi trả một phần hoặc toàn bộ chi phí khám bệnh, chữa bệnh cho người tham gia.`,
+        aiWrongNotes: `B hỗ trợ người lao động mất việc làm; C và D là các loại hình bảo hiểm thương mại bảo vệ tài sản hoặc trách nhiệm bồi thường thiệt hại dân sự.`,
+        aiTip: `Chăm sóc sức khoẻ + do Nhà nước thực hiện = Bảo hiểm y tế (BHYT).`
+      },
+      {
+        id: 8,
+        topic: `Lập kế hoạch kinh doanh`,
+        stem: `Nội dung nào sau đây thuộc kế hoạch hoạt động kinh doanh?`,
+        options: {
+          A: `Tên kế hoạch kinh doanh.`,
+          B: `Ý tưởng kinh doanh.`,
+          C: `Mục tiêu kinh doanh.`,
+          D: `Kế hoạch tiếp thị, bán hàng.`
+        },
+        answer: `D`,
+        aiExplanation: `Trong cấu trúc bản kế hoạch kinh doanh, phần "Kế hoạch hoạt động kinh doanh" bao gồm các kế hoạch triển khai cụ thể như: kế hoạch sản xuất/cung ứng, kế hoạch tiếp thị và bán hàng, kế hoạch nhân sự, kế hoạch tài chính.`,
+        aiWrongNotes: `A, B, C là các nội dung mở đầu và định hướng ban đầu trước khi xây dựng các kế hoạch hoạt động kinh doanh chi tiết.`,
+        aiTip: `Kế hoạch hoạt động = Sản xuất + Tiếp thị/Bán hàng + Nhân sự + Tài chính.`
+      },
+      {
+        id: 9,
+        topic: `Lập kế hoạch kinh doanh`,
+        stem: `Anh V dự định mở quán cà phê nhưng chưa tính toán vốn, địa điểm và khách hàng mục tiêu mà đã thuê mặt bằng. Việc chưa lập kế hoạch kinh doanh có thể dẫn đến hậu quả nào?`,
+        options: {
+          A: `Chắc chắn bị cơ quan nhà nước xử phạt hành chính vì chưa có bản kế hoạch kinh doanh bằng văn bản.`,
+          B: `Khó xác định mục tiêu, thiếu thông tin về điều kiện thực hiện nên dễ gặp rủi ro khi triển khai.`,
+          C: `Chắc chắn có nhiều khách hàng hơn và doanh thu tăng ngay do không bị ràng buộc bởi kế hoạch.`,
+          D: `Được miễn các chi phí đầu tư ban đầu trong suốt thời gian kinh doanh.`
+        },
+        answer: `B`,
+        aiExplanation: `Lập kế hoạch kinh doanh giúp chủ thể tính toán kĩ lưỡng về vốn, mặt bằng, khách hàng mục tiêu và dự phòng rủi ro. Thuê mặt bằng khi chưa khảo sát và lập kế hoạch sẽ khiến anh V thiếu căn cứ thực tế, dễ mất cân đối tài chính và gặp rủi ro thất bại.`,
+        aiWrongNotes: `A sai vì pháp luật không phạt hành chính hộ/doanh nghiệp chỉ vì thiếu bản kế hoạch kinh doanh nội bộ; C và D đều phi thực tế.`,
+        aiTip: `Thiếu kế hoạch kinh doanh → Mất phương hướng + Dễ gặp rủi ro tài chính.`
+      },
+      {
+        id: 10,
+        topic: `Trách nhiệm xã hội của doanh nghiệp`,
+        stem: `Nội dung nào sau đây nói đúng về trách nhiệm xã hội của doanh nghiệp?`,
+        options: {
+          A: `Doanh nghiệp thực hiện cả trách nhiệm bắt buộc và tự nguyện đối với xã hội, vì phát triển bền vững.`,
+          B: `Doanh nghiệp chỉ thực hiện các trách nhiệm do pháp luật bắt buộc, không cần làm gì thêm.`,
+          C: `Doanh nghiệp chỉ chịu trách nhiệm trước chủ sở hữu và các cổ đông của doanh nghiệp.`,
+          D: `Doanh nghiệp chỉ phải thực hiện khi hoạt động kinh doanh đã có lợi nhuận cao.`
+        },
+        answer: `A`,
+        aiExplanation: `Trách nhiệm xã hội của doanh nghiệp (CSR) bao gồm toàn bộ trách nhiệm bắt buộc (tuân thủ pháp luật, nộp thuế, bảo vệ môi trường) và trách nhiệm tự nguyện (đạo đức kinh doanh, hoạt động nhân văn vì cộng đồng), hướng tới mục tiêu phát triển bền vững.`,
+        aiWrongNotes: `B bỏ qua trách nhiệm đạo đức và nhân văn; C thu hẹp đối tượng trách nhiệm (doanh nghiệp còn chịu trách nhiệm với người lao động, khách hàng, cộng đồng); D sai vì các trách nhiệm như kinh tế, pháp lí phải thực hiện ngay từ khi hoạt động.`,
+        aiTip: `CSR = Bắt buộc (kinh tế, pháp lí) + Tự nguyện (đạo đức, nhân văn).`
+      },
+      {
+        id: 11,
+        topic: `Trách nhiệm xã hội của doanh nghiệp`,
+        stem: `Doanh nghiệp bảo đảm kinh doanh hiệu quả, tạo việc làm, thu nhập cho người lao động và cung cấp sản phẩm chất lượng cho người tiêu dùng là thực hiện trách nhiệm nào?`,
+        options: {
+          A: `Trách nhiệm pháp lí.`,
+          B: `Trách nhiệm kinh tế.`,
+          C: `Trách nhiệm đạo đức.`,
+          D: `Trách nhiệm nhân văn.`
+        },
+        answer: `B`,
+        aiExplanation: `Trách nhiệm kinh tế là trách nhiệm cơ bản nhất của doanh nghiệp: sản xuất, cung ứng hàng hoá – dịch vụ chất lượng đáp ứng nhu cầu xã hội, hoạt động kinh doanh có hiệu quả, tạo việc làm và thu nhập ổn định cho người lao động.`,
+        aiWrongNotes: `A nhấn mạnh việc tuân thủ luật pháp và nộp thuế; C nhấn mạnh chuẩn mực đạo đức ngoài luật; D là các hoạt động từ thiện, thiện nguyện vì cộng đồng.`,
+        aiTip: `Kinh doanh hiệu quả + Tạo việc làm + Sản phẩm chất lượng = Trách nhiệm kinh tế.`
+      },
+      {
+        id: 12,
+        topic: `Trách nhiệm xã hội của doanh nghiệp`,
+        stem: `Hành vi nào sau đây thể hiện doanh nghiệp thiếu trách nhiệm đối với xã hội?`,
+        options: {
+          A: `Công ty U công khai thông tin sản phẩm và chủ động đổi trả khi khách hàng phản ánh lỗi.`,
+          B: `Công ty V đào tạo lại nghề cho công nhân khi chuyển đổi sang dây chuyền tự động hoá.`,
+          C: `Công ty T phát hiện lô điện gia dụng có nguy cơ chập điện nhưng không thu hồi, vẫn tiếp tục bán ra.`,
+          D: `Công ty W chuyển sang dùng năng lượng mặt trời cho nhà xưởng để giảm phát thải.`
+        },
+        answer: `C`,
+        aiExplanation: `Biết sản phẩm có lỗi nguy hiểm (nguy cơ chập điện) nhưng cố tình không thu hồi mà vẫn bán ra thị trường là hành vi xâm phạm nghiêm trọng quyền lợi và sự an toàn của người tiêu dùng, vi phạm cả trách nhiệm pháp lí lẫn đạo đức kinh doanh.`,
+        aiWrongNotes: `A (minh bạch với khách hàng), B (chăm lo chuyển đổi nghề cho người lao động), D (bảo vệ môi trường) đều là những biểu hiện tích cực của trách nhiệm xã hội.`,
+        aiTip: `Bán hàng lỗi gây mất an toàn = Thiếu trách nhiệm với người tiêu dùng và xã hội.`
+      },
+      {
+        id: 13,
+        topic: `Tăng trưởng & Phát triển kinh tế`,
+        stem: `Chỉ tiêu nào phản ánh mức độ bất bình đẳng trong phân phối thu nhập giữa các tầng lớp dân cư?`,
+        options: {
+          A: `Hệ số Gini.`,
+          B: `Tổng sản phẩm quốc nội bình quân đầu người (GDP/người).`,
+          C: `Tổng thu nhập quốc dân (GNI).`,
+          D: `Tỉ trọng của ngành dịch vụ trong GDP.`
+        },
+        answer: `A`,
+        aiExplanation: `Hệ số Gini có giá trị từ 0 đến 1 dùng để đo lường mức độ bất bình đẳng trong phân phối thu nhập giữa các nhóm dân cư (Gini càng gần 0 thì phân phối càng công bằng, càng gần 1 thì bất bình đẳng thu nhập càng lớn).`,
+        aiWrongNotes: `B phản ánh thu nhập bình quân (không cho thấy sự chênh lệch giữa người giàu và người nghèo); C là tổng thu nhập của công dân một nước; D phản ánh cơ cấu ngành kinh tế.`,
+        aiTip: `Hệ số Gini → Đo lường bất bình đẳng phân phối thu nhập.`
+      },
+      {
+        id: 14,
+        topic: `Tăng trưởng & Phát triển kinh tế`,
+        stem: `Nhận định nào giải thích đúng vai trò của phát triển kinh tế đối với tiến bộ xã hội?`,
+        options: {
+          A: `Phát triển kinh tế làm cho người dân phải giảm chi tiêu cho giáo dục, y tế để tập trung sản xuất.`,
+          B: `Phát triển kinh tế chỉ có tác dụng tạo ra của cải vật chất, không liên quan đến công bằng xã hội.`,
+          C: `Phát triển kinh tế giúp phân phối công bằng hơn, nâng cao chất lượng sống, giảm chênh lệch giữa các vùng.`,
+          D: `Phát triển kinh tế bảo đảm người dân có mức thu nhập hoàn toàn như nhau ở mọi vùng.`
+        },
+        answer: `C`,
+        aiExplanation: `Phát triển kinh tế tạo ra nguồn lực tài chính và cơ sở vật chất để thực hiện các chính sách phúc lợi, đầu tư cho giáo dục – y tế, nâng cao chất lượng cuộc sống và từng bước thu hẹp khoảng cách phát triển giữa các vùng miền.`,
+        aiWrongNotes: `A sai vì kinh tế phát triển giúp người dân tăng khả năng chi tiêu cho giáo dục, y tế; B sai vì phát triển kinh tế gắn chặt với tiến bộ và công bằng xã hội; D sai vì công bằng không đồng nghĩa với cào bằng thu nhập tuyệt đối.`,
+        aiTip: `Phát triển kinh tế → Nguồn lực cho an sinh, nâng cao chất lượng sống và giảm chênh lệch.`
+      },
+      {
+        id: 15,
+        topic: `Tăng trưởng & Phát triển kinh tế`,
+        stem: `Bốn bạn trẻ trong một câu lạc bộ khởi nghiệp (tình huống giả định) nêu dự định sau. Dự định nào góp phần thúc đẩy tăng trưởng, phát triển kinh tế?`,
+        options: {
+          A: `Bạn M bán hàng trực tuyến không rõ nguồn gốc, không xuất hoá đơn để thu lợi nhanh trong thời gian ngắn.`,
+          B: `Bạn N lập nền tảng thương mại điện tử kết nối nông sản địa phương với người tiêu dùng, tuân thủ pháp luật.`,
+          C: `Bạn P kêu gọi rút vốn khỏi mọi hoạt động sản xuất để giữ tiền mặt vì cho rằng đầu tư là rủi ro.`,
+          D: `Bạn Q khai thác cát trái phép ven sông để bán nhằm tăng thu nhập nhanh.`
+        },
+        answer: `B`,
+        aiExplanation: `Dự định của bạn N ứng dụng công nghệ số vào tiêu thụ nông sản địa phương và tuân thủ đúng pháp luật, vừa mở rộng thị trường, tăng thu nhập cho người dân, vừa đóng góp ngân sách và thúc đẩy tăng trưởng kinh tế bền vững.`,
+        aiWrongNotes: `A trốn thuế và bán hàng không rõ nguồn gốc; C làm ngưng trệ dòng vốn đầu tư vào sản xuất; D khai thác tài nguyên trái phép gây sạt lở và huỷ hoại môi trường.`,
+        aiTip: `Đổi mới sáng tạo + Tuân thủ pháp luật = Thúc đẩy phát triển kinh tế.`
+      },
+      {
+        id: 16,
+        topic: `Hội nhập kinh tế quốc tế`,
+        stem: `Hội nhập kinh tế quốc tế là quá trình quốc gia thực hiện điều nào sau đây?`,
+        options: {
+          A: `Tách riêng nền kinh tế của mình khỏi các nền kinh tế khác để tự cung tự cấp.`,
+          B: `Chấp nhận để các quốc gia khác quyết định toàn bộ chính sách kinh tế của mình.`,
+          C: `Chỉ thu hút vốn đầu tư nước ngoài mà không tham gia vào bất kì hoạt động thương mại quốc tế nào.`,
+          D: `Gắn kết nền kinh tế của mình với các nền kinh tế khác dựa trên chia sẻ lợi ích và chuẩn mực chung.`
+        },
+        answer: `D`,
+        aiExplanation: `Hội nhập kinh tế quốc tế là quá trình gắn kết nền kinh tế quốc gia với khu vực và thế giới trên cơ sở bình đẳng, tự nguyện, cùng chia sẻ lợi ích và tuân thủ các nguyên tắc, chuẩn mực quốc tế chung.`,
+        aiWrongNotes: `A là tư duy khép kín, tự cung tự cấp; B là đánh mất độc lập tự chủ kinh tế; C là cách tiếp cận phiến diện vì hội nhập bao gồm cả thương mại, đầu tư, dịch vụ, lao động và khoa học công nghệ.`,
+        aiTip: `Hội nhập = Gắn kết + Chia sẻ lợi ích + Chuẩn mực chung (nhưng vẫn tự chủ).`
+      },
+      {
+        id: 17,
+        topic: `Hội nhập kinh tế quốc tế`,
+        stem: `Việt Nam kí hiệp định thương mại tự do với một quốc gia đối tác để hai bên cùng giảm thuế quan cho hàng hoá của nhau. Đây là cấp độ hội nhập kinh tế nào?`,
+        options: {
+          A: `Hội nhập kinh tế khu vực.`,
+          B: `Hội nhập kinh tế song phương.`,
+          C: `Hội nhập kinh tế toàn cầu.`,
+          D: `Liên kết kinh tế liên vùng trong nước.`
+        },
+        answer: `B`,
+        aiExplanation: `Hiệp định thương mại tự do được kí kết trực tiếp giữa hai quốc gia (Việt Nam và một quốc gia đối tác) nhằm cắt giảm thuế quan và thúc đẩy trao đổi hàng hoá song phương thuộc cấp độ hội nhập kinh tế song phương.`,
+        aiWrongNotes: `A là liên kết giữa nhiều quốc gia trong cùng một khu vực; C là ở cấp độ toàn cầu (như WTO); D là liên kết nội địa giữa các địa phương trong nước.`,
+        aiTip: `"Với một quốc gia đối tác" (2 bên) = Hội nhập kinh tế song phương.`
+      },
+      {
+        id: 18,
+        topic: `Bảo hiểm & An sinh xã hội`,
+        stem: `Bảo hiểm xã hội bảo đảm thay thế hoặc bù đắp một phần thu nhập của người tham gia khi họ bị giảm hoặc mất thu nhập vì lí do nào?`,
+        options: {
+          A: `Ốm đau, thai sản, tai nạn lao động, bệnh nghề nghiệp, hết tuổi lao động hoặc chết.`,
+          B: `Doanh nghiệp thay đổi chiến lược kinh doanh và cơ cấu tổ chức theo hướng mới.`,
+          C: `Người lao động được tăng lương, thưởng theo kết quả công việc trong năm.`,
+          D: `Người lao động chuyển nơi cư trú và làm việc sang địa phương khác.`
+        },
+        answer: `A`,
+        aiExplanation: `Theo Luật Bảo hiểm xã hội, bảo hiểm xã hội bảo đảm thay thế hoặc bù đắp một phần thu nhập cho người lao động khi bị giảm hoặc mất thu nhập do các rủi ro và sự kiện bảo hiểm gồm: ốm đau, thai sản, tai nạn lao động, bệnh nghề nghiệp, hết tuổi lao động hoặc chết.`,
+        aiWrongNotes: `B, C, D không phải là các sự kiện rủi ro sức khoẻ hoặc tuổi lao động thuộc phạm vi chi trả thay thế thu nhập của quỹ bảo hiểm xã hội.`,
+        aiTip: `5 chế độ BHXH bắt buộc: Ốm đau, Thai sản, TNLĐ-BNN, Hưu trí, Tử tuất.`
+      },
+      {
+        id: 19,
+        topic: `Bảo hiểm & An sinh xã hội`,
+        stem: `Hợp đồng bảo hiểm có đối tượng là sức khoẻ, thân thể và tính mạng con người (ốm đau, bệnh tật, tai nạn…) thuộc loại hình nào?`,
+        options: {
+          A: `Bảo hiểm tài sản.`,
+          B: `Bảo hiểm thất nghiệp.`,
+          C: `Bảo hiểm trách nhiệm dân sự.`,
+          D: `Bảo hiểm con người.`
+        },
+        answer: `D`,
+        aiExplanation: `Theo phân loại đối tượng bảo hiểm trong kinh doanh bảo hiểm, hợp đồng bảo hiểm lấy sức khoẻ, thân thể và tính mạng con người làm đối tượng bảo hiểm được gọi là bảo hiểm con người (ví dụ: bảo hiểm nhân thọ, bảo hiểm tai nạn con người, bảo hiểm sức khoẻ).`,
+        aiWrongNotes: `A bảo vệ tài sản vật chất; B hỗ trợ khi người lao động mất việc làm; C bảo vệ trách nhiệm bồi thường thiệt hại cho bên thứ ba.`,
+        aiTip: `Đối tượng là sức khoẻ, thân thể, tính mạng = Bảo hiểm con người.`
+      },
+      {
+        id: 20,
+        topic: `Lập kế hoạch kinh doanh`,
+        stem: `Nội dung nào sau đây thuộc kế hoạch hoạt động kinh doanh?`,
+        options: {
+          A: `Ý tưởng kinh doanh.`,
+          B: `Mục tiêu kinh doanh.`,
+          C: `Kế hoạch tài chính.`,
+          D: `Điều kiện thực hiện ý tưởng kinh doanh.`
+        },
+        answer: `C`,
+        aiExplanation: `Kế hoạch tài chính (dự toán nguồn vốn, chi phí, doanh thu, lợi nhuận và dòng tiền) là một bộ phận cấu thành trực tiếp của kế hoạch hoạt động kinh doanh, giúp đánh giá tính khả thi tài chính của dự án.`,
+        aiWrongNotes: `A (ý tưởng), B (mục tiêu) và D (phân tích điều kiện/thời cơ, thách thức) thuộc các bước khởi đầu định hình phương án trước khi triển khai các kế hoạch hoạt động cụ thể.`,
+        aiTip: `Kế hoạch tài chính là phần cốt lõi của kế hoạch hoạt động kinh doanh.`
+      },
+      {
+        id: 21,
+        topic: `Lập kế hoạch kinh doanh`,
+        stem: `Phát biểu nào giải thích đúng sự cần thiết phải lập kế hoạch kinh doanh?`,
+        options: {
+          A: `Giúp chủ thể kinh doanh bảo đảm chắc chắn thu được lợi nhuận ngay trong năm đầu tiên.`,
+          B: `Giúp chủ thể kinh doanh không cần theo dõi, đánh giá kết quả kinh doanh về sau.`,
+          C: `Giúp chủ thể kinh doanh loại bỏ hoàn toàn sự cạnh tranh trên thị trường.`,
+          D: `Giúp chủ thể nhận diện thiếu sót, rủi ro để chủ động điều chỉnh và có định hướng tốt hơn.`
+        },
+        answer: `D`,
+        aiExplanation: `Lập kế hoạch kinh doanh giúp chủ thể xác định rõ mục tiêu, chiến lược, cân đối nguồn lực và đặc biệt là nhận diện sớm các thiếu sót, rủi ro tiềm ẩn để chủ động điều chỉnh phương án và nâng cao hiệu quả kinh doanh.`,
+        aiWrongNotes: `A và C đều khẳng định tuyệt đối không đúng với thực tế thị trường; B sai vì sau khi lập kế hoạch vẫn phải thường xuyên kiểm tra, đánh giá và điều chỉnh.`,
+        aiTip: `Lập kế hoạch kinh doanh giúp định hướng rõ ràng và chủ động phòng ngừa rủi ro.`
+      },
+      {
+        id: 22,
+        topic: `Trách nhiệm xã hội của doanh nghiệp`,
+        stem: `Khẳng định nào phản ánh đúng về trách nhiệm xã hội của doanh nghiệp?`,
+        options: {
+          A: `Chỉ gồm các khoản đóng góp từ thiện của doanh nghiệp cho cộng đồng.`,
+          B: `Gồm trách nhiệm bắt buộc và tự nguyện, mang lại ảnh hưởng tích cực cho xã hội, cộng đồng.`,
+          C: `Chỉ áp dụng với doanh nghiệp nhà nước và các doanh nghiệp có quy mô lớn.`,
+          D: `Là việc doanh nghiệp quảng bá thương hiệu của mình bằng mọi cách.`
+        },
+        answer: `B`,
+        aiExplanation: `Trách nhiệm xã hội của doanh nghiệp bao hàm cả các nghĩa vụ bắt buộc (kinh tế, pháp lí) và các cam kết tự nguyện (đạo đức, nhân văn), tạo ra tác động tích cực và bền vững cho cộng đồng, người lao động và môi trường.`,
+        aiWrongNotes: `A đồng nhất trách nhiệm xã hội với từ thiện (thiếu kinh tế, pháp lí, đạo đức); C sai vì mọi doanh nghiệp đều có trách nhiệm xã hội; D sai vì quảng bá "bằng mọi cách" có thể vi phạm đạo đức và pháp luật.`,
+        aiTip: `Mọi doanh nghiệp đều thực hiện CSR gồm cả phần bắt buộc và phần tự nguyện.`
+      },
+      {
+        id: 23,
+        topic: `Trách nhiệm xã hội của doanh nghiệp`,
+        stem: `Doanh nghiệp tuân thủ pháp luật kinh doanh, nộp thuế đầy đủ là thực hiện hình thức trách nhiệm xã hội nào?`,
+        options: {
+          A: `Trách nhiệm kinh tế.`,
+          B: `Trách nhiệm đạo đức.`,
+          C: `Trách nhiệm pháp lí.`,
+          D: `Trách nhiệm nhân văn.`
+        },
+        answer: `C`,
+        aiExplanation: `Trách nhiệm pháp lí đòi hỏi doanh nghiệp phải tuân thủ nghiêm chỉnh các quy định của pháp luật về kinh doanh, thuế, lao động, an toàn sản phẩm và bảo vệ môi trường trong suốt quá trình hoạt động.`,
+        aiWrongNotes: `A liên quan đến hiệu quả sản xuất kinh doanh, tạo việc làm; B và D thuộc nhóm trách nhiệm tự nguyện vượt lên trên yêu cầu tối thiểu của pháp luật.`,
+        aiTip: `Tuân thủ pháp luật + Nộp thuế đầy đủ = Trách nhiệm pháp lí.`
+      },
+      {
+        id: 24,
+        topic: `Trách nhiệm xã hội của doanh nghiệp`,
+        stem: `Cơ sở Y (tình huống giả định) thu mua nông sản của nông dân. Việc làm nào là biểu hiện thiếu trách nhiệm đối với xã hội?`,
+        options: {
+          A: `Cơ sở Y kí hợp đồng bao tiêu nông sản nhưng khi giá giảm thì đơn phương huỷ, không trả tiền hàng đã nhận.`,
+          B: `Cơ sở Z thanh toán đúng hạn theo hợp đồng và hỗ trợ nông dân kĩ thuật canh tác an toàn, hiệu quả.`,
+          C: `Cơ sở X công khai giá thu mua và ghi rõ nguồn gốc nông sản trên bao bì của từng lô sản phẩm.`,
+          D: `Cơ sở W đầu tư kho lạnh để giảm thất thoát nông sản sau thu hoạch và giữ giá ổn định cho nông dân.`
+        },
+        answer: `A`,
+        aiExplanation: `Đơn phương huỷ hợp đồng khi giá giảm và quỵt tiền hàng đã nhận của nông dân là hành vi vi phạm pháp luật hợp đồng thương mại và đạo đức kinh doanh, đẩy người nông dân vào cảnh thua lỗ, thể hiện sự thiếu trách nhiệm đối với xã hội.`,
+        aiWrongNotes: `B, C, D đều thể hiện sự minh bạch, giữ chữ tín, đồng hành hỗ trợ nông dân và bảo đảm chất lượng nông sản cho người tiêu dùng.`,
+        aiTip: `Bội tín hợp đồng, không thanh toán tiền hàng = Vi phạm pháp lí và đạo đức kinh doanh.`
+      }
+    ];
+
+    const PART2_QUESTIONS = [
+      {
+        id: 1,
+        topic: `Tăng trưởng & Phát triển kinh tế`,
+        context: `Huyện H (tình huống giả định) đẩy mạnh điện gió, điện mặt trời; trong 5 năm GDP tăng nhanh, thu nhập bình quân của người dân tăng, tỉ lệ hộ nghèo đa chiều giảm. Tuy nhiên, một số điểm khai thác cát ven sông làm sạt lở bờ sông, ảnh hưởng đến đất canh tác của người dân.`,
+        statements: [
+          {
+            num: 1,
+            text: `Phát triển bền vững là sự kết hợp hài hoà giữa phát triển kinh tế, phát triển xã hội và bảo vệ môi trường.`,
+            answer: `Đ`,
+            explain: `Nhận định chuẩn xác theo lí thuyết KTPL 12: phát triển bền vững phải bảo đảm hài hoà ba trụ cột kinh tế, xã hội và môi trường.`
+          },
+          {
+            num: 2,
+            text: `Tăng trưởng kinh tế của huyện H không có vai trò gì trong việc giảm tỉ lệ hộ nghèo đa chiều.`,
+            answer: `S`,
+            explain: `Tăng trưởng kinh tế giúp tạo thêm việc làm, nâng thu nhập bình quân và tăng nguồn lực ngân sách cho giảm nghèo; đây là tiền đề quan trọng giúp giảm tỉ lệ hộ nghèo đa chiều.`
+          },
+          {
+            num: 3,
+            text: `Việc sạt lở bờ sông chỉ ảnh hưởng đến môi trường, không tác động đến đời sống người dân và tăng trưởng của huyện H.`,
+            answer: `S`,
+            explain: `Sạt lở làm mất đất canh tác của người dân, ảnh hưởng trực tiếp đến sinh kế, thu nhập của hộ nông dân và kéo giảm sự ổn định tăng trưởng kinh tế lâu dài của địa phương.`
+          },
+          {
+            num: 4,
+            text: `Để giữ nguồn thu, huyện H nên tiếp tục cho phép khai thác cát ven sông vượt mức quy định.`,
+            answer: `S`,
+            explain: `Khai thác tài nguyên vượt mức quy định là vi phạm pháp luật và phá huỷ môi trường; huyện H cần kiểm soát nghiêm, xử lí vi phạm để bảo vệ phát triển bền vững.`
+          }
+        ]
+      },
+      {
+        id: 2,
+        topic: `Hội nhập kinh tế quốc tế`,
+        context: `Việt Nam gia nhập Tổ chức Thương mại Thế giới (WTO) năm 2007 và tham gia nhiều hiệp định thương mại khu vực. Hợp tác xã N (tình huống giả định) tuân thủ tiêu chuẩn VietGAP và quy định truy xuất nguồn gốc nên xuất khẩu được nông sản sang thị trường mới. Trong khi đó, một số người lợi dụng chính sách ưu đãi để khai báo sai xuất xứ hàng hoá.`,
+        statements: [
+          {
+            num: 1,
+            text: `Việc Việt Nam tham gia WTO là hình thức hội nhập kinh tế toàn cầu.`,
+            answer: `Đ`,
+            explain: `WTO là tổ chức thương mại đa phương toàn cầu, nên việc gia nhập WTO năm 2007 là hình thức hội nhập kinh tế toàn cầu của Việt Nam.`
+          },
+          {
+            num: 2,
+            text: `Hội nhập kinh tế quốc tế tạo điều kiện tiếp cận vốn, khoa học – công nghệ và kinh nghiệm quản lí từ bên ngoài.`,
+            answer: `Đ`,
+            explain: `Đây là lợi ích trọng tâm của hội nhập kinh tế quốc tế, giúp các nước đang phát triển nâng cao năng lực sản xuất và khả năng cạnh tranh.`
+          },
+          {
+            num: 3,
+            text: `Hội nhập kinh tế quốc tế làm cho nền kinh tế mất hoàn toàn tính độc lập, tự chủ nên các nước đang phát triển cần tránh hội nhập.`,
+            answer: `S`,
+            explain: `Hội nhập đặt ra thách thức về cạnh tranh nhưng không làm mất hoàn toàn độc lập, tự chủ nếu có chiến lược phù hợp; tránh hội nhập sẽ khiến nền kinh tế bị cô lập và tụt hậu.`
+          },
+          {
+            num: 4,
+            text: `Việc khai báo sai xuất xứ hàng hoá để hưởng ưu đãi là hành vi không chấp hành chính sách hội nhập, cần bị phê phán.`,
+            answer: `Đ`,
+            explain: `Gian lận xuất xứ vi phạm cam kết quốc tế và pháp luật, làm mất uy tín hàng Việt Nam và có thể dẫn đến bị áp thuế chống lẩn tránh/trừng phạt thương mại.`
+          }
+        ]
+      },
+      {
+        id: 3,
+        topic: `Bảo hiểm & An sinh xã hội`,
+        context: `Anh Q (tình huống giả định) là lao động tự do, không thuộc diện tham gia bảo hiểm xã hội bắt buộc. Một lần bị tai nạn giao thông, anh phải nghỉ việc dài ngày và thu nhập bị gián đoạn. Địa phương anh sống có chính sách trợ cấp thường xuyên cho người khuyết tật nặng và hỗ trợ vay vốn ưu đãi cho hộ cận nghèo.`,
+        statements: [
+          {
+            num: 1,
+            text: `Trợ cấp thường xuyên cho người khuyết tật nặng thuộc nhóm chính sách trợ giúp xã hội.`,
+            answer: `Đ`,
+            explain: `Trong hệ thống an sinh xã hội, hỗ trợ bằng tiền hoặc hiện vật (thường xuyên/đột xuất) cho các nhóm yếu thế như người khuyết tật nặng thuộc chính sách trợ giúp xã hội.`
+          },
+          {
+            num: 2,
+            text: `Chỉ người nghèo mới cần được bảo đảm an sinh xã hội vì người có thu nhập ổn định không gặp rủi ro.`,
+            answer: `S`,
+            explain: `An sinh xã hội bảo vệ mọi công dân trước rủi ro; ngay cả người có thu nhập ổn định vẫn có thể gặp tai nạn, bệnh tật, thất nghiệp hoặc tuổi già làm gián đoạn thu nhập.`
+          },
+          {
+            num: 3,
+            text: `Anh Q có thể tham gia bảo hiểm xã hội tự nguyện để có lương hưu khi hết tuổi lao động và chọn mức đóng phù hợp với thu nhập.`,
+            answer: `Đ`,
+            explain: `Lao động tự do có quyền tham gia BHXH tự nguyện để tích luỹ hưởng lương hưu và tự chọn mức thu nhập căn cứ đóng phù hợp khả năng tài chính (đồng thời được Nhà nước hỗ trợ một phần mức đóng).`
+          },
+          {
+            num: 4,
+            text: `Người lao động và chủ doanh nghiệp có thể thoả thuận không đóng bảo hiểm xã hội bắt buộc để tăng lương thực nhận.`,
+            answer: `S`,
+            explain: `BHXH bắt buộc là nghĩa vụ theo luật định đối với đối tượng thuộc diện tham gia; các bên không được phép thoả thuận trốn đóng hoặc bỏ đóng BHXH bắt buộc.`
+          }
+        ]
+      },
+      {
+        id: 4,
+        topic: `Trách nhiệm xã hội của doanh nghiệp`,
+        context: `Công ty G (tình huống giả định) kinh doanh vật liệu xây dựng, đầu tư hệ thống lọc bụi, kí hợp đồng lao động đầy đủ và mỗi năm trích kinh phí xây nhà tình nghĩa cho hộ nghèo. Công ty H cùng ngành, để giảm chi phí đã dùng phụ gia không rõ nguồn gốc trong sản phẩm và không trang bị bảo hộ lao động cho công nhân.`,
+        statements: [
+          {
+            num: 1,
+            text: `Việc công ty G xây nhà tình nghĩa cho hộ nghèo thuộc trách nhiệm nhân văn của doanh nghiệp.`,
+            answer: `Đ`,
+            explain: `Hoạt động thiện nguyện, hỗ trợ nhà tình nghĩa cho hộ nghèo là đóng góp tự nguyện vì cộng đồng, thuộc trách nhiệm nhân văn (từ thiện) của doanh nghiệp.`
+          },
+          {
+            num: 2,
+            text: `Thực hiện trách nhiệm xã hội chủ yếu làm giảm khả năng cạnh tranh của công ty G so với công ty H.`,
+            answer: `S`,
+            explain: `Thực hiện tốt trách nhiệm xã hội giúp công ty G nâng cao uy tín thương hiệu, giữ chân nhân lực và thu hút khách hàng, qua đó tăng năng lực cạnh tranh bền vững.`
+          },
+          {
+            num: 3,
+            text: `Công ty H dùng phụ gia không rõ nguồn gốc là biểu hiện thiếu trách nhiệm với người tiêu dùng và cần bị phê phán.`,
+            answer: `Đ`,
+            explain: `Dùng phụ gia không rõ nguồn gốc làm giảm chất lượng và tiềm ẩn nguy hại cho sức khoẻ, an toàn người dùng, vi phạm cả trách nhiệm pháp lí và đạo đức kinh doanh.`
+          },
+          {
+            num: 4,
+            text: `Vì công ty H có lợi nhuận cao nên có thể coi là đã thực hiện tốt trách nhiệm xã hội dù không bảo đảm an toàn lao động.`,
+            answer: `S`,
+            explain: `Lợi nhuận không thể thay thế cho nghĩa vụ tuân thủ pháp luật về an toàn lao động; doanh nghiệp chỉ hoàn thành trách nhiệm xã hội khi hài hoà cả kinh tế, pháp lí, đạo đức và nhân văn.`
+          }
+        ]
+      }
+    ];
+
+    const TOPICS = [
+      `Tăng trưởng & Phát triển kinh tế`,
+      `Hội nhập kinh tế quốc tế`,
+      `Bảo hiểm & An sinh xã hội`,
+      `Lập kế hoạch kinh doanh`,
+      `Trách nhiệm xã hội của doanh nghiệp`
+    ];
+
+    let appState = {
+      part1Answers: {},
+      part2Answers: {},
+      revealedAnswers: {},
+      revealedAI: {},
+      submitted: false,
+      activeFilter: `all`,
+      activeTopic: `all`
+    };
+
+    function saveState() {
+      const saveLabel = document.getElementById(`save-status`);
+      if (saveLabel) saveLabel.textContent = `Đang lưu tiến độ…`;
+      if (window.notebookAppApi && typeof window.notebookAppApi.setAppState === `function`) {
+        window.notebookAppApi.setAppState(appState).then(function() {
+          if (saveLabel) saveLabel.textContent = `Đã lưu tiến độ làm bài`;
+        }).catch(function() {
+          if (saveLabel) saveLabel.textContent = `Chế độ thực hành trực tiếp`;
+        });
+      } else {
+        if (saveLabel) saveLabel.textContent = `Chế độ thực hành trực tiếp`;
+      }
+    }
+
+    function formatDecimal(num) {
+      return num.toFixed(2).replace(`.`, `,`);
+    }
+
+    function getPart2QuestionScore(q) {
+      const userMap = appState.part2Answers[q.id] || {};
+      let correctCount = 0;
+      q.statements.forEach(function(st) {
+        if (userMap[st.num] === st.answer) correctCount += 1;
+      });
+      if (correctCount === 1) return 0.1;
+      if (correctCount === 2) return 0.25;
+      if (correctCount === 3) return 0.5;
+      if (correctCount === 4) return 1.0;
+      return 0;
+    }
+
+    function computeStats() {
+      let p1Answered = 0;
+      let p1Correct = 0;
+      PART1_QUESTIONS.forEach(function(q) {
+        const chosen = appState.part1Answers[q.id];
+        if (chosen) {
+          p1Answered += 1;
+          if (chosen === q.answer) p1Correct += 1;
+        }
+      });
+
+      let p2Answered = 0;
+      let p2Correct = 0;
+      let p2Score = 0;
+      PART2_QUESTIONS.forEach(function(q) {
+        const userMap = appState.part2Answers[q.id] || {};
+        q.statements.forEach(function(st) {
+          if (userMap[st.num]) {
+            p2Answered += 1;
+            if (userMap[st.num] === st.answer) p2Correct += 1;
+          }
+        });
+        p2Score += getPart2QuestionScore(q);
+      });
+
+      const p1Score = p1Correct * 0.25;
+      const totalScore = p1Score + p2Score;
+      const totalItems = 40;
+      const totalAnswered = p1Answered + p2Answered;
+      const pct = Math.round((totalAnswered / totalItems) * 100);
+
+      return {
+        p1Answered: p1Answered,
+        p1Correct: p1Correct,
+        p1Score: p1Score,
+        p2Answered: p2Answered,
+        p2Correct: p2Correct,
+        p2Score: p2Score,
+        totalScore: totalScore,
+        totalAnswered: totalAnswered,
+        pct: pct
+      };
+    }
+
+    function isPart1Wrong(q) {
+      const chosen = appState.part1Answers[q.id];
+      return chosen !== q.answer;
+    }
+
+    function isPart2Wrong(q) {
+      const userMap = appState.part2Answers[q.id] || {};
+      return q.statements.some(function(st) {
+        return userMap[st.num] !== st.answer;
+      });
+    }
+
+    function isPart2Complete(q) {
+      const userMap = appState.part2Answers[q.id] || {};
+      return q.statements.every(function(st) {
+        return Boolean(userMap[st.num]);
+      });
+    }
+
+    function selectPart1Option(qId, optKey) {
+      appState.part1Answers[qId] = optKey;
+      renderAll();
+      saveState();
+    }
+
+    function selectPart2Option(qId, stmtNum, val) {
+      if (!appState.part2Answers[qId]) appState.part2Answers[qId] = {};
+      appState.part2Answers[qId][stmtNum] = val;
+      renderAll();
+      saveState();
+    }
+
+    function toggleRevealAnswer(key) {
+      appState.revealedAnswers[key] = !appState.revealedAnswers[key];
+      renderAll();
+      saveState();
+    }
+
+    function toggleRevealAI(key) {
+      appState.revealedAI[key] = !appState.revealedAI[key];
+      renderAll();
+      saveState();
+    }
+
+    function toggleAllAI() {
+      const allKeys = [];
+      PART1_QUESTIONS.forEach(function(q) { allKeys.push(`p1_` + q.id); });
+      PART2_QUESTIONS.forEach(function(q) { allKeys.push(`p2_` + q.id); });
+      const allOpen = allKeys.every(function(k) { return Boolean(appState.revealedAI[k]); });
+      allKeys.forEach(function(k) {
+        appState.revealedAI[k] = !allOpen;
+      });
+      renderAll();
+      saveState();
+    }
+
+    function submitExam() {
+      appState.submitted = true;
+      renderAll();
+      saveState();
+      const panel = document.getElementById(`results-panel`);
+      if (panel) {
+        panel.scrollIntoView({ behavior: `smooth`, block: `nearest` });
+      }
+    }
+
+    function handleReset(btn) {
+      if (!btn) return;
+      if (btn.dataset.armed !== `true`) {
+        btn.dataset.armed = `true`;
+        btn.classList.remove(`btn-secondary`);
+        btn.classList.add(`btn-danger-armed`);
+        btn.textContent = `Bấm lần nữa để làm lại`;
+        setTimeout(function() {
+          if (btn.dataset.armed === `true`) {
+            btn.dataset.armed = `false`;
+            btn.classList.remove(`btn-danger-armed`);
+            btn.classList.add(`btn-secondary`);
+            btn.innerHTML = `<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="1 4 1 10 7 10"/><path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"/></svg> Làm lại`;
+          }
+        }, 4000);
+        return;
+      }
+      btn.dataset.armed = `false`;
+      btn.classList.remove(`btn-danger-armed`);
+      btn.classList.add(`btn-secondary`);
+      btn.innerHTML = `<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="1 4 1 10 7 10"/><path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"/></svg> Làm lại`;
+
+      appState.part1Answers = {};
+      appState.part2Answers = {};
+      appState.revealedAnswers = {};
+      appState.revealedAI = {};
+      appState.submitted = false;
+      if (appState.activeFilter === `wrong`) appState.activeFilter = `all`;
+      renderAll();
+      saveState();
+    }
+
+    function setFilter(filterVal) {
+      appState.activeFilter = filterVal;
+      renderAll();
+      saveState();
+    }
+
+    function setTopic(topicVal) {
+      appState.activeTopic = topicVal;
+      renderAll();
+      saveState();
+    }
+
+    function resetFilters() {
+      appState.activeFilter = `all`;
+      appState.activeTopic = `all`;
+      const sel = document.getElementById(`topic-select`);
+      if (sel) sel.value = `all`;
+      renderAll();
+      saveState();
+    }
+
+    function jumpToQuestion(domId) {
+      const target = document.getElementById(domId);
+      if (!target) {
+        appState.activeFilter = `all`;
+        appState.activeTopic = `all`;
+        const sel = document.getElementById(`topic-select`);
+        if (sel) sel.value = `all`;
+        renderAll();
+      }
+      const el = document.getElementById(domId);
+      if (el) {
+        el.scrollIntoView({ behavior: `smooth`, block: `start` });
+      }
+    }
+
+    function shouldShowPart1(q) {
+      if (appState.activeTopic !== `all` && q.topic !== appState.activeTopic) return false;
+      if (appState.activeFilter === `part2`) return false;
+      if (appState.activeFilter === `unanswered` && appState.part1Answers[q.id]) return false;
+      if (appState.activeFilter === `wrong` && (!appState.submitted || !isPart1Wrong(q))) return false;
+      return true;
+    }
+
+    function shouldShowPart2(q) {
+      if (appState.activeTopic !== `all` && q.topic !== appState.activeTopic) return false;
+      if (appState.activeFilter === `part1`) return false;
+      if (appState.activeFilter === `unanswered` && isPart2Complete(q)) return false;
+      if (appState.activeFilter === `wrong` && (!appState.submitted || !isPart2Wrong(q))) return false;
+      return true;
+    }
+
+    function renderSummaryAndResults(stats) {
+      const progressHeadline = document.getElementById(`progress-headline`);
+      const progressFill = document.getElementById(`progress-bar-fill`);
+      const progressSub = document.getElementById(`progress-sub`);
+      if (progressHeadline) {
+        progressHeadline.textContent = `Phần I: ` + stats.p1Answered + `/24 câu • Phần II: ` + stats.p2Answered + `/16 ý`;
+      }
+      if (progressFill) {
+        progressFill.style.width = stats.pct + `%`;
+      }
+      if (progressSub) {
+        progressSub.textContent = `Đã trả lời ` + stats.totalAnswered + `/40 mục đánh giá (` + stats.pct + `%)`;
+      }
+
+      const scoreHeadline = document.getElementById(`score-headline`);
+      const scoreSub = document.getElementById(`score-sub`);
+      const submitBtn = document.getElementById(`btn-submit`);
+      const chipWrong = document.getElementById(`chip-wrong`);
+      const resultsPanel = document.getElementById(`results-panel`);
+
+      if (appState.submitted) {
+        if (scoreHeadline) scoreHeadline.textContent = formatDecimal(stats.totalScore) + ` / 10 điểm`;
+        if (scoreSub) {
+          scoreSub.textContent = `Đúng ` + stats.p1Correct + `/24 câu Phần I (` + formatDecimal(stats.p1Score) + ` đ) • ` + stats.p2Correct + `/16 ý Phần II (` + formatDecimal(stats.p2Score) + ` đ)`;
+        }
+        if (submitBtn) submitBtn.textContent = `Cập nhật điểm`;
+        if (chipWrong) chipWrong.classList.remove(`is-hidden`);
+        if (resultsPanel) {
+          resultsPanel.classList.add(`is-visible`);
+          const finalBig = document.getElementById(`final-score-big`);
+          const verdictMsg = document.getElementById(`final-verdict-msg`);
+          const listEl = document.getElementById(`score-breakdown-list`);
+          const barsEl = document.getElementById(`topic-bars`);
+
+          if (finalBig) finalBig.textContent = formatDecimal(stats.totalScore) + ` / 10`;
+          if (verdictMsg) {
+            if (stats.totalScore >= 8.5) {
+              verdictMsg.textContent = `Kết quả xuất sắc! Bạn nắm rất chắc kiến thức trọng tâm học kì I.`;
+            } else if (stats.totalScore >= 6.5) {
+              verdictMsg.textContent = `Mức Khá — Hãy xem giải thích A.I ở các câu làm sai để củng cố thêm.`;
+            } else if (stats.totalScore >= 5.0) {
+              verdictMsg.textContent = `Đạt yêu cầu cơ bản — Nên ôn lại các ý Đúng/Sai và từ khoá từng chuyên đề.`;
+            } else {
+              verdictMsg.textContent = `Cần ôn tập thêm — Hãy lọc các câu làm sai và đọc kĩ phân tích từ A.I.`;
+            }
+          }
+          if (listEl) {
+            listEl.innerHTML =
+              `<li><span>Phần I (24 câu × 0,25đ)</span><strong>` + stats.p1Correct + `/24 đúng (` + formatDecimal(stats.p1Score) + ` đ)</strong></li>` +
+              `<li><span>Phần II (4 câu tình huống, 16 ý)</span><strong>` + stats.p2Correct + `/16 ý đúng (` + formatDecimal(stats.p2Score) + ` đ)</strong></li>` +
+              `<li><span>Tổng cộng điểm quy đổi</span><strong>` + formatDecimal(stats.totalScore) + ` / 10,00 điểm</strong></li>`;
+          }
+          if (barsEl) {
+            let barsHtml = ``;
+            TOPICS.forEach(function(topicName) {
+              let tTotal = 0;
+              let tCorrect = 0;
+              PART1_QUESTIONS.forEach(function(q) {
+                if (q.topic === topicName) {
+                  tTotal += 1;
+                  if (appState.part1Answers[q.id] === q.answer) tCorrect += 1;
+                }
+              });
+              PART2_QUESTIONS.forEach(function(q) {
+                if (q.topic === topicName) {
+                  const uMap = appState.part2Answers[q.id] || {};
+                  q.statements.forEach(function(st) {
+                    tTotal += 1;
+                    if (uMap[st.num] === st.answer) tCorrect += 1;
+                  });
+                }
+              });
+              const tPct = tTotal > 0 ? Math.round((tCorrect / tTotal) * 100) : 0;
+              barsHtml += `<div class="topic-bar-row">` +
+                `<span class="topic-bar-name">` + topicName + `</span>` +
+                `<span class="topic-bar-stat">` + tCorrect + `/` + tTotal + ` mục (` + tPct + `%)</span>` +
+                `<div class="topic-bar-track"><div class="topic-bar-fill" style="width:` + tPct + `%"></div></div>` +
+              `</div>`;
+            });
+            barsEl.innerHTML = barsHtml;
+          }
+        }
+      } else {
+        if (scoreHeadline) scoreHeadline.textContent = `Chưa nộp bài`;
+        if (scoreSub) scoreSub.textContent = `Chọn đáp án từng câu hoặc bấm Nộp bài để chấm điểm toàn bộ đề thi.`;
+        if (submitBtn) {
+          submitBtn.innerHTML = `<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg> Nộp bài`;
+        }
+        if (chipWrong) chipWrong.classList.add(`is-hidden`);
+        if (resultsPanel) resultsPanel.classList.remove(`is-visible`);
+      }
+
+      const toggleAllBtn = document.getElementById(`btn-toggle-all-ai`);
+      if (toggleAllBtn) {
+        const allKeys = [];
+        PART1_QUESTIONS.forEach(function(q) { allKeys.push(`p1_` + q.id); });
+        PART2_QUESTIONS.forEach(function(q) { allKeys.push(`p2_` + q.id); });
+        const allOpen = allKeys.every(function(k) { return Boolean(appState.revealedAI[k]); });
+        toggleAllBtn.classList.toggle(`is-open`, allOpen);
+        toggleAllBtn.innerHTML = `<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3l1.912 5.813a2 2 0 0 0 1.275 1.275L21 12l-5.813 1.912a2 2 0 0 0-1.275 1.275L12 21l-1.912-5.813a2 2 0 0 0-1.275-1.275L3 12l5.813-1.912a2 2 0 0 0 1.275-1.275L12 3z"/></svg> ` +
+          (allOpen ? `Thu gọn giải thích A.I` : `Mở hết giải thích A.I`);
+      }
+
+      const filterBtns = document.querySelectorAll(`.filter-chip`);
+      filterBtns.forEach(function(btn) {
+        btn.classList.toggle(`is-active`, btn.dataset.filter === appState.activeFilter);
+      });
+      const topicSel = document.getElementById(`topic-select`);
+      if (topicSel) topicSel.value = appState.activeTopic;
+    }
+
+    function renderPart1() {
+      const container = document.getElementById(`part1-container`);
+      const section = document.getElementById(`section-part1`);
+      if (!container || !section) return;
+
+      const visibleList = PART1_QUESTIONS.filter(shouldShowPart1);
+      if (visibleList.length === 0) {
+        section.classList.add(`is-hidden`);
+        container.innerHTML = ``;
+        return 0;
+      }
+      section.classList.remove(`is-hidden`);
+
+      let html = ``;
+      visibleList.forEach(function(q) {
+        const key = `p1_` + q.id;
+        const chosen = appState.part1Answers[q.id];
+        const showAns = appState.submitted || Boolean(appState.revealedAnswers[key]);
+        const showAI = Boolean(appState.revealedAI[key]);
+        const isCorrect = chosen === q.answer;
+
+        let cardStateClass = ``;
+        let statusPillClass = ``;
+        let statusText = `Chưa chọn`;
+        if (showAns) {
+          if (chosen && isCorrect) {
+            cardStateClass = `state-correct`;
+            statusPillClass = `is-correct`;
+            statusText = `Đúng (+0,25 đ)`;
+          } else if (chosen && !isCorrect) {
+            cardStateClass = `state-wrong`;
+            statusPillClass = `is-wrong`;
+            statusText = `Chưa đúng (Đáp án ` + q.answer + `)`;
+          } else {
+            cardStateClass = `state-wrong`;
+            statusPillClass = `is-wrong`;
+            statusText = `Bỏ trống (Đáp án ` + q.answer + `)`;
+          }
+        } else if (chosen) {
+          statusPillClass = `is-answered`;
+          statusText = `Đã chọn ` + chosen;
+        }
+
+        let optionsHtml = ``;
+        [`A`, `B`, `C`, `D`].forEach(function(optKey) {
+          const isSelected = chosen === optKey;
+          const isRightOpt = q.answer === optKey;
+          let optClass = `option-btn`;
+          let badgeHtml = `<span></span>`;
+
+          if (showAns) {
+            if (isRightOpt) {
+              optClass += ` is-correct-reveal`;
+              badgeHtml = `<span class="option-badge is-correct">Đáp án đúng</span>`;
+            } else if (isSelected && !isRightOpt) {
+              optClass += ` is-wrong-reveal`;
+              badgeHtml = `<span class="option-badge is-wrong">Bạn chọn</span>`;
+            }
+          } else if (isSelected) {
+            optClass += ` is-selected`;
+          }
+
+          optionsHtml +=
+            `<button type="button" class="` + optClass + `" onclick="selectPart1Option(` + q.id + `, '` + optKey + `')" aria-pressed="` + (isSelected ? `true` : `false`) + `">` +
+              `<span class="option-key">` + optKey + `</span>` +
+              `<span class="option-text">` + q.options[optKey] + `</span>` +
+              badgeHtml +
+            `</button>`;
+        });
+
+        const paddedNum = q.id < 10 ? `0` + q.id : String(q.id);
+        html +=
+          `<div class="question-wrapper" id="q-p1-` + q.id + `">` +
+            `<article class="question-card ` + cardStateClass + `">` +
+              `<div class="q-meta-row">` +
+                `<div class="q-badges">` +
+                  `<span class="index-num">PHẦN I • CÂU ` + paddedNum + `</span>` +
+                  `<span class="topic-tag">` + q.topic + `</span>` +
+                `</div>` +
+                `<span class="status-pill ` + statusPillClass + `">` + statusText + `</span>` +
+              `</div>` +
+              `<p class="q-stem">` + q.stem + `</p>` +
+              `<div class="options-list" role="group" aria-label="Phương án câu ` + q.id + `">` + optionsHtml + `</div>` +
+              `<div class="q-footer">` +
+                `<div class="q-footer-actions">` +
+                  `<button type="button" class="btn btn-secondary btn-sm btn-answer ` + (appState.revealedAnswers[key] ? `is-open` : ``) + `" onclick="toggleRevealAnswer('` + key + `')">` +
+                    (appState.revealedAnswers[key] ? `Ẩn đáp án` : `Xem đáp án`) +
+                  `</button>` +
+                  `<button type="button" class="btn btn-ai btn-sm ` + (showAI ? `is-open` : ``) + `" onclick="toggleRevealAI('` + key + `')">` +
+                    `<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3l1.912 5.813a2 2 0 0 0 1.275 1.275L21 12l-5.813 1.912a2 2 0 0 0-1.275 1.275L12 21l-1.912-5.813a2 2 0 0 0-1.275-1.275L3 12l5.813-1.912a2 2 0 0 0 1.275-1.275L12 3z"/></svg> ` +
+                    (showAI ? `Ẩn giải thích A.I` : `Giải thích từ A.I`) +
+                  `</button>` +
+                `</div>` +
+                (showAns ? `<span class="inline-answer-note">Đáp án chuẩn: ` + q.answer + `</span>` : ``) +
+              `</div>` +
+              `<div class="ai-box ` + (showAI ? `is-open` : ``) + `">` +
+                `<div class="ai-box-head">` +
+                  `<span class="ai-badge">Phân tích &amp; giải thích từ A.I</span>` +
+                  `<span class="ai-answer-chip">Đáp án: ` + q.answer + `</span>` +
+                `</div>` +
+                `<div class="ai-body">` +
+                  `<p><strong>Vì sao chọn ` + q.answer + `:</strong> ` + q.aiExplanation + `</p>` +
+                  `<p><strong>Loại trừ phương án khác:</strong> ` + q.aiWrongNotes + `</p>` +
+                `</div>` +
+                `<div class="ai-key-tip"><strong>Ghi nhớ nhanh:</strong> ` + q.aiTip + `</div>` +
+              `</div>` +
+            `</article>` +
+          `</div>`;
+      });
+
+      container.innerHTML = html;
+      return visibleList.length;
+    }
+
+    function renderPart2() {
+      const container = document.getElementById(`part2-container`);
+      const section = document.getElementById(`section-part2`);
+      if (!container || !section) return;
+
+      const visibleList = PART2_QUESTIONS.filter(shouldShowPart2);
+      if (visibleList.length === 0) {
+        section.classList.add(`is-hidden`);
+        container.innerHTML = ``;
+        return 0;
+      }
+      section.classList.remove(`is-hidden`);
+
+      let html = ``;
+      visibleList.forEach(function(q) {
+        const key = `p2_` + q.id;
+        const userMap = appState.part2Answers[q.id] || {};
+        const showAns = appState.submitted || Boolean(appState.revealedAnswers[key]);
+        const showAI = Boolean(appState.revealedAI[key]);
+
+        let answeredCount = 0;
+        let correctCount = 0;
+        q.statements.forEach(function(st) {
+          if (userMap[st.num]) answeredCount += 1;
+          if (userMap[st.num] === st.answer) correctCount += 1;
+        });
+        const qScore = getPart2QuestionScore(q);
+
+        let cardStateClass = ``;
+        let statusPillClass = ``;
+        let statusText = `Đã chọn ` + answeredCount + `/4 ý`;
+        if (showAns) {
+          if (correctCount === 4) {
+            cardStateClass = `state-correct`;
+            statusPillClass = `is-correct`;
+            statusText = `Đúng 4/4 ý (+1,00 đ)`;
+          } else if (correctCount > 0) {
+            cardStateClass = `state-partial`;
+            statusPillClass = `is-partial`;
+            statusText = `Đúng ` + correctCount + `/4 ý (+` + formatDecimal(qScore) + ` đ)`;
+          } else {
+            cardStateClass = `state-wrong`;
+            statusPillClass = `is-wrong`;
+            statusText = `Đúng 0/4 ý (0,00 đ)`;
+          }
+        } else if (answeredCount > 0) {
+          statusPillClass = `is-answered`;
+        } else {
+          statusText = `Chưa chọn ý nào`;
+        }
+
+        let statementsHtml = ``;
+        let aiStmtsHtml = ``;
+        q.statements.forEach(function(st) {
+          const uChoice = userMap[st.num];
+          let rowClass = `statement-row`;
+          if (showAns) {
+            if (uChoice === st.answer) rowClass += ` is-correct-reveal`;
+            else rowClass += ` is-wrong-reveal`;
+          }
+
+          let btnTrueClass = `tf-btn`;
+          let btnFalseClass = `tf-btn`;
+          if (uChoice === `Đ`) btnTrueClass += ` is-selected`;
+          if (uChoice === `S`) btnFalseClass += ` is-selected`;
+
+          if (showAns) {
+            if (st.answer === `Đ`) {
+              btnTrueClass += ` is-correct-target`;
+              if (uChoice === `S`) btnFalseClass += ` is-wrong-target`;
+            } else {
+              btnFalseClass += ` is-correct-target`;
+              if (uChoice === `Đ`) btnTrueClass += ` is-wrong-target`;
+            }
+          }
+
+          statementsHtml +=
+            `<div class="` + rowClass + `">` +
+              `<div class="statement-text">` +
+                `<span class="statement-num">Ý ` + st.num + `.</span>` + st.text +
+              `</div>` +
+              `<div class="tf-controls" role="group" aria-label="Câu ` + q.id + ` ý ` + st.num + `">` +
+                `<button type="button" class="` + btnTrueClass + `" onclick="selectPart2Option(` + q.id + `, ` + st.num + `, 'Đ')" aria-pressed="` + (uChoice === `Đ` ? `true` : `false`) + `"><span class="tf-key">Đ</span> Đúng</button>` +
+                `<button type="button" class="` + btnFalseClass + `" onclick="selectPart2Option(` + q.id + `, ` + st.num + `, 'S')" aria-pressed="` + (uChoice === `S` ? `true` : `false`) + `"><span class="tf-key">S</span> Sai</button>` +
+              `</div>` +
+            `</div>`;
+
+          const verdictLabel = st.answer === `Đ` ? `ĐÚNG` : `SAI`;
+          const verdictClass = st.answer === `Đ` ? `is-true` : `is-false`;
+          aiStmtsHtml +=
+            `<li class="ai-stmt-item">` +
+              `<span class="ai-stmt-verdict ` + verdictClass + `">Ý ` + st.num + ` (` + verdictLabel + `):</span> ` +
+              st.explain +
+            `</li>`;
+        });
+
+        const paddedNum = `0` + q.id;
+        const ansSummary = q.statements.map(function(st) { return st.num + `-` + st.answer; }).join(` • `);
+
+        html +=
+          `<div class="question-wrapper" id="q-p2-` + q.id + `">` +
+            `<article class="question-card ` + cardStateClass + `">` +
+              `<div class="q-meta-row">` +
+                `<div class="q-badges">` +
+                  `<span class="index-num">PHẦN II • CÂU ` + paddedNum + `</span>` +
+                  `<span class="topic-tag">` + q.topic + `</span>` +
+                `</div>` +
+                `<span class="status-pill ` + statusPillClass + `">` + statusText + `</span>` +
+              `</div>` +
+              `<div class="case-context">` +
+                `<span class="case-context-label">Tình huống tham khảo</span>` +
+                q.context +
+              `</div>` +
+              `<div class="statements-list">` + statementsHtml + `</div>` +
+              `<div class="q-footer">` +
+                `<div class="q-footer-actions">` +
+                  `<button type="button" class="btn btn-secondary btn-sm btn-answer ` + (appState.revealedAnswers[key] ? `is-open` : ``) + `" onclick="toggleRevealAnswer('` + key + `')">` +
+                    (appState.revealedAnswers[key] ? `Ẩn đáp án` : `Xem đáp án`) +
+                  `</button>` +
+                  `<button type="button" class="btn btn-ai btn-sm ` + (showAI ? `is-open` : ``) + `" onclick="toggleRevealAI('` + key + `')">` +
+                    `<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3l1.912 5.813a2 2 0 0 0 1.275 1.275L21 12l-5.813 1.912a2 2 0 0 0-1.275 1.275L12 21l-1.912-5.813a2 2 0 0 0-1.275-1.275L3 12l5.813-1.912a2 2 0 0 0 1.275-1.275L12 3z"/></svg> ` +
+                    (showAI ? `Ẩn giải thích A.I` : `Giải thích từ A.I`) +
+                  `</button>` +
+                `</div>` +
+                (showAns ? `<span class="inline-answer-note">Đáp án: ` + ansSummary + `</span>` : ``) +
+              `</div>` +
+              `<div class="ai-box ` + (showAI ? `is-open` : ``) + `">` +
+                `<div class="ai-box-head">` +
+                  `<span class="ai-badge">Phân tích từng ý từ A.I</span>` +
+                  `<span class="ai-answer-chip">` + ansSummary + `</span>` +
+                `</div>` +
+                `<ul class="ai-stmt-list">` + aiStmtsHtml + `</ul>` +
+              `</div>` +
+            `</article>` +
+          `</div>`;
+      });
+
+      container.innerHTML = html;
+      return visibleList.length;
+    }
+
+    function renderNavigator() {
+      const nav1 = document.getElementById(`nav-grid-part1`);
+      const nav2 = document.getElementById(`nav-grid-part2`);
+      if (nav1) {
+        let html1 = ``;
+        PART1_QUESTIONS.forEach(function(q) {
+          const chosen = appState.part1Answers[q.id];
+          const showAns = appState.submitted || Boolean(appState.revealedAnswers[`p1_` + q.id]);
+          let cls = `nav-dot`;
+          if (showAns) {
+            if (chosen === q.answer) cls += ` is-correct`;
+            else cls += ` is-wrong`;
+          } else if (chosen) {
+            cls += ` is-answered`;
+          }
+          html1 += `<button type="button" class="` + cls + `" onclick="jumpToQuestion('q-p1-` + q.id + `')" title="Đi tới Phần I - Câu ` + q.id + `">` + q.id + `</button>`;
+        });
+        nav1.innerHTML = html1;
+      }
+
+      if (nav2) {
+        let html2 = ``;
+        PART2_QUESTIONS.forEach(function(q) {
+          const userMap = appState.part2Answers[q.id] || {};
+          const showAns = appState.submitted || Boolean(appState.revealedAnswers[`p2_` + q.id]);
+          let answeredCount = 0;
+          let correctCount = 0;
+          q.statements.forEach(function(st) {
+            if (userMap[st.num]) answeredCount += 1;
+            if (userMap[st.num] === st.answer) correctCount += 1;
+          });
+          let cls = `nav-dot`;
+          if (showAns) {
+            if (correctCount === 4) cls += ` is-correct`;
+            else if (correctCount > 0) cls += ` is-partial`;
+            else cls += ` is-wrong`;
+          } else if (answeredCount > 0) {
+            cls += ` is-answered`;
+          }
+          html2 += `<button type="button" class="` + cls + `" onclick="jumpToQuestion('q-p2-` + q.id + `')" title="Đi tới Phần II - Câu ` + q.id + `">C` + q.id + `</button>`;
+        });
+        nav2.innerHTML = html2;
+      }
+    }
+
+    function renderAll() {
+      const stats = computeStats();
+      renderSummaryAndResults(stats);
+      const count1 = renderPart1();
+      const count2 = renderPart2();
+      renderNavigator();
+
+      const emptyState = document.getElementById(`empty-state`);
+      const emptyMsg = document.getElementById(`empty-state-msg`);
+      if (emptyState) {
+        const isEmpty = count1 === 0 && count2 === 0;
+        emptyState.classList.toggle(`is-visible`, isEmpty);
+        if (isEmpty && emptyMsg) {
+          if (appState.activeFilter === `wrong`) {
+            emptyMsg.textContent = `Tuyệt vời! Bạn không có câu nào làm sai trong chuyên đề đang chọn.`;
+          } else if (appState.activeFilter === `unanswered`) {
+            emptyMsg.textContent = `Bạn đã hoàn thành toàn bộ câu hỏi trong bộ lọc này.`;
+          } else {
+            emptyMsg.textContent = `Không có câu hỏi nào khớp với bộ lọc và chuyên đề đang chọn.`;
+          }
+        }
+      }
+    }
+
+    async function initApp() {
+      if (window.notebookAppApi && typeof window.notebookAppApi.getAppState === `function`) {
+        try {
+          const saved = await window.notebookAppApi.getAppState();
+          if (saved && typeof saved === `object`) {
+            if (saved.part1Answers) appState.part1Answers = saved.part1Answers;
+            if (saved.part2Answers) appState.part2Answers = saved.part2Answers;
+            if (saved.revealedAnswers) appState.revealedAnswers = saved.revealedAnswers;
+            if (saved.revealedAI) appState.revealedAI = saved.revealedAI;
+            if (typeof saved.submitted === `boolean`) appState.submitted = saved.submitted;
+            if (saved.activeFilter) appState.activeFilter = saved.activeFilter;
+            if (saved.activeTopic) appState.activeTopic = saved.activeTopic;
+          }
+        } catch (e) {
+          // Graceful fallback if no persisted state
+        }
+      }
+
+      renderAll();
+
+      if (window.notebookAppApi && typeof window.notebookAppApi.notifyAppReady === `function`) {
+        window.notebookAppApi.notifyAppReady();
+      }
+    }
+
+    document.addEventListener(`DOMContentLoaded`, initApp);
+  </script>
 </body>
 </html>
